@@ -1,22 +1,48 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NovelAI Prompt Tool</title>
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovelAI プロンプトツール</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header id="top">
-  <div id="chips"></div>
-  <div class="actions">
-    <button id="copy">コピー</button>
-    <button id="clear">全消去</button>
+  <header>
+    <h1>NovelAI プロンプトツール</h1>
+    <div class="actions">
+      <button id="copyBtn">コピー</button>
+      <button id="clearBtn">全消去</button>
+    </div>
+  </header>
+
+  <div id="chips" class="chips">
+    <span class="hint">ここに選択したプロンプトが表示されます</span>
   </div>
-  <nav id="tabs"></nav>
-</header>
-<main id="content"></main>
-<div id="overlay" hidden><div id="panel"></div></div>
-<script src="app.js"></script>
+
+  <div id="buttons" class="buttons"></div>
+
+  <!-- 色選択モーダル -->
+  <div id="colorModal" class="modal hidden">
+    <div class="modal-content">
+      <h3 id="colorTitle">色を選択</h3>
+      <div id="colorButtons" class="color-buttons"></div>
+      <button id="colorCancel" class="cancel">キャンセル</button>
+    </div>
+  </div>
+
+  <!-- 重み入力モーダル -->
+  <div id="weightModal" class="modal hidden">
+    <div class="modal-content">
+      <h3>重みを入力</h3>
+      <input type="number" id="weightInput" step="0.1" min="0.1" max="5" value="1.0">
+      <div class="modal-actions">
+        <button id="weightOk">決定</button>
+        <button id="weightCancel" class="cancel">キャンセル</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="tags.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
