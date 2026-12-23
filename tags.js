@@ -20,11 +20,11 @@ const CATEGORIES = [
     "name": "構図・アングル",
     "tags": [
       {
-        "label": "view from above",
+        "label": "view 上から",
         "text": "view_from_above"
       },
       {
-        "label": "view from below",
+        "label": "view 下から",
         "text": "view_from_below"
       },
       {
@@ -76,11 +76,11 @@ const CATEGORIES = [
         "text": "three-quarter_view"
       },
       {
-        "label": "close-up",
+        "label": "クローズアップ",
         "text": "close-up"
       },
       {
-        "label": "extreme close-up",
+        "label": "extreme クローズアップ",
         "text": "extreme_close-up"
       },
       {
@@ -92,35 +92,35 @@ const CATEGORIES = [
         "text": "long_shot"
       },
       {
-        "label": "full body",
+        "label": "全身",
         "text": "full_body"
       },
       {
-        "label": "upper body",
+        "label": "上半身",
         "text": "upper_body"
       },
       {
-        "label": "lower body",
+        "label": "lower 体",
         "text": "lower_body"
       },
       {
-        "label": "cowboy shot",
+        "label": "カウボーイショット",
         "text": "cowboy_shot"
       },
       {
-        "label": "from behind",
+        "label": "後ろから",
         "text": "from_behind"
       },
       {
-        "label": "from side",
+        "label": "横から",
         "text": "from_side"
       },
       {
-        "label": "from above",
+        "label": "上から",
         "text": "from_above"
       },
       {
-        "label": "from below",
+        "label": "下から",
         "text": "from_below"
       },
       {
@@ -197,7 +197,7 @@ const CATEGORIES = [
         "text": "object_censor"
       },
       {
-        "label": "hair censor",
+        "label": "髪 censor",
         "text": "hair_censor"
       },
       {
@@ -233,11 +233,11 @@ const CATEGORIES = [
         "text": "sticker_censor"
       },
       {
-        "label": "black censor",
+        "label": "黒 censor",
         "text": "black_censor"
       },
       {
-        "label": "white censor",
+        "label": "白 censor",
         "text": "white_censor"
       },
       {
@@ -258,7 +258,7 @@ const CATEGORIES = [
         "text": "2girls"
       },
       {
-        "label": "3girls",
+        "label": "三人の女の子",
         "text": "3girls"
       },
       {
@@ -278,7 +278,7 @@ const CATEGORIES = [
         "text": "1boy"
       },
       {
-        "label": "2boys",
+        "label": "二人の男の子",
         "text": "2boys"
       },
       {
@@ -298,7 +298,7 @@ const CATEGORIES = [
         "text": "6+boys"
       },
       {
-        "label": "multiple girls",
+        "label": "複数の女の子",
         "text": "multiple_girls"
       },
       {
@@ -347,7 +347,7 @@ const CATEGORIES = [
         "text": "pastel_colors"
       },
       {
-        "label": "vibrant colors",
+        "label": "viブラnt colors",
         "text": "vibrant_colors"
       },
       {
@@ -416,23 +416,23 @@ const CATEGORIES = [
     "name": "焦点",
     "tags": [
       {
-        "label": "focus on face",
+        "label": "focus on 顔",
         "text": "focus_on_face"
       },
       {
-        "label": "focus on eyes",
+        "label": "focus on 目",
         "text": "focus_on_eyes"
       },
       {
-        "label": "focus on hair",
+        "label": "focus on 髪",
         "text": "focus_on_hair"
       },
       {
-        "label": "focus on breasts",
+        "label": "focus on 胸",
         "text": "focus_on_breasts"
       },
       {
-        "label": "focus on ass",
+        "label": "focus on お尻",
         "text": "focus_on_ass"
       },
       {
@@ -440,15 +440,15 @@ const CATEGORIES = [
         "text": "focus_on_crotch"
       },
       {
-        "label": "focus on legs",
+        "label": "focus on 足",
         "text": "focus_on_legs"
       },
       {
-        "label": "focus on feet",
+        "label": "focus on 足",
         "text": "focus_on_feet"
       },
       {
-        "label": "focus on hands",
+        "label": "focus on 手",
         "text": "focus_on_hands"
       },
       {
@@ -724,7 +724,7 @@ const CATEGORIES = [
         "text": "head"
       },
       {
-        "label": "face",
+        "label": "顔",
         "text": "face"
       },
       {
@@ -740,7 +740,7 @@ const CATEGORIES = [
         "text": "chest"
       },
       {
-        "label": "breasts",
+        "label": "胸",
         "text": "breasts"
       },
       {
@@ -760,7 +760,7 @@ const CATEGORIES = [
         "text": "hips"
       },
       {
-        "label": "ass",
+        "label": "お尻",
         "text": "ass"
       },
       {
@@ -784,11 +784,11 @@ const CATEGORIES = [
         "text": "ankles"
       },
       {
-        "label": "feet",
+        "label": "足",
         "text": "feet"
       },
       {
-        "label": "arms",
+        "label": "腕",
         "text": "arms"
       },
       {
@@ -796,7 +796,7 @@ const CATEGORIES = [
         "text": "elbows"
       },
       {
-        "label": "forearms",
+        "label": "fore腕",
         "text": "forearms"
       },
       {
@@ -804,7 +804,7 @@ const CATEGORIES = [
         "text": "wrists"
       },
       {
-        "label": "hands",
+        "label": "手",
         "text": "hands"
       },
       {
@@ -825,47 +825,47 @@ const CATEGORIES = [
     "name": "お尻",
     "tags": [
       {
-        "label": "ass",
+        "label": "お尻",
         "text": "ass"
       },
       {
-        "label": "ass focus",
+        "label": "お尻 focus",
         "text": "ass_focus"
       },
       {
-        "label": "ass visible through thighs",
+        "label": "お尻 visible through thighs",
         "text": "ass_visible_through_thighs"
       },
       {
-        "label": "ass support",
+        "label": "お尻 support",
         "text": "ass_support"
       },
       {
-        "label": "ass grab",
+        "label": "お尻 grab",
         "text": "ass_grab"
       },
       {
-        "label": "ass smother",
+        "label": "お尻 smother",
         "text": "ass_smother"
       },
       {
-        "label": "spread ass",
+        "label": "spread お尻",
         "text": "spread_ass"
       },
       {
-        "label": "ass cutout",
+        "label": "お尻 cutout",
         "text": "ass_cutout"
       },
       {
-        "label": "heart-shaped ass",
+        "label": "heart-shaped お尻",
         "text": "heart-shaped_ass"
       },
       {
-        "label": "plump ass",
+        "label": "plump お尻",
         "text": "plump_ass"
       },
       {
-        "label": "flat ass",
+        "label": "flat お尻",
         "text": "flat_ass"
       }
     ]
@@ -874,27 +874,27 @@ const CATEGORIES = [
     "name": "胸",
     "tags": [
       {
-        "label": "breasts",
+        "label": "胸",
         "text": "breasts"
       },
       {
-        "label": "small breasts",
+        "label": "small 胸",
         "text": "small_breasts"
       },
       {
-        "label": "medium breasts",
+        "label": "medium 胸",
         "text": "medium_breasts"
       },
       {
-        "label": "large breasts",
+        "label": "large 胸",
         "text": "large_breasts"
       },
       {
-        "label": "huge breasts",
+        "label": "huge 胸",
         "text": "huge_breasts"
       },
       {
-        "label": "gigantic breasts",
+        "label": "gigantic 胸",
         "text": "gigantic_breasts"
       },
       {
@@ -1024,7 +1024,7 @@ const CATEGORIES = [
     "name": "目",
     "tags": [
       {
-        "label": "eyes",
+        "label": "目",
         "text": "eyes"
       },
       {
@@ -1036,31 +1036,31 @@ const CATEGORIES = [
         "text": "red_eyes"
       },
       {
-        "label": "green eyes",
+        "label": "緑の目",
         "text": "green_eyes"
       },
       {
-        "label": "yellow eyes",
+        "label": "黄 目",
         "text": "yellow_eyes"
       },
       {
-        "label": "purple eyes",
+        "label": "紫の目",
         "text": "purple_eyes"
       },
       {
-        "label": "brown eyes",
+        "label": "茶色の目",
         "text": "brown_eyes"
       },
       {
-        "label": "grey eyes",
+        "label": "灰 目",
         "text": "grey_eyes"
       },
       {
-        "label": "black eyes",
+        "label": "黒 目",
         "text": "black_eyes"
       },
       {
-        "label": "white eyes",
+        "label": "白 目",
         "text": "white_eyes"
       },
       {
@@ -1068,7 +1068,7 @@ const CATEGORIES = [
         "text": "heterochromia"
       },
       {
-        "label": "glowing eyes",
+        "label": "glowing 目",
         "text": "glowing_eyes"
       },
       {
@@ -1084,7 +1084,7 @@ const CATEGORIES = [
         "text": "star-shaped_pupils"
       },
       {
-        "label": "closed eyes",
+        "label": "目を閉じる",
         "text": "closed_eyes"
       },
       {
@@ -1092,11 +1092,11 @@ const CATEGORIES = [
         "text": "one_eye_closed"
       },
       {
-        "label": "half-closed eyes",
+        "label": "half-目を閉じる",
         "text": "half-closed_eyes"
       },
       {
-        "label": "wide eyes",
+        "label": "wide 目",
         "text": "wide_eyes"
       },
       {
@@ -1171,7 +1171,7 @@ const CATEGORIES = [
     "name": "髪",
     "tags": [
       {
-        "label": "hair",
+        "label": "髪",
         "text": "hair"
       },
       {
@@ -1183,23 +1183,23 @@ const CATEGORIES = [
         "text": "short_hair"
       },
       {
-        "label": "medium hair",
+        "label": "medium 髪",
         "text": "medium_hair"
       },
       {
-        "label": "very long hair",
+        "label": "very 長い髪",
         "text": "very_long_hair"
       },
       {
-        "label": "twin tails",
+        "label": "ツインテール",
         "text": "twin_tails"
       },
       {
-        "label": "ponytail",
+        "label": "ポニーテール",
         "text": "ponytail"
       },
       {
-        "label": "braids",
+        "label": "三つ編みs",
         "text": "braids"
       },
       {
@@ -1207,7 +1207,7 @@ const CATEGORIES = [
         "text": "bun"
       },
       {
-        "label": "drill hair",
+        "label": "drill 髪",
         "text": "drill_hair"
       },
       {
@@ -1223,31 +1223,31 @@ const CATEGORIES = [
         "text": "sidelocks"
       },
       {
-        "label": "hair over one eye",
+        "label": "髪 over one eye",
         "text": "hair_over_one_eye"
       },
       {
-        "label": "hair between eyes",
+        "label": "髪 between 目",
         "text": "hair_between_eyes"
       },
       {
-        "label": "hair ornament",
+        "label": "髪 ornament",
         "text": "hair_ornament"
       },
       {
-        "label": "hair ribbon",
+        "label": "髪 リボン",
         "text": "hair_ribbon"
       },
       {
-        "label": "hair bow",
+        "label": "髪 bow",
         "text": "hair_bow"
       },
       {
-        "label": "hair flower",
+        "label": "髪 flower",
         "text": "hair_flower"
       },
       {
-        "label": "hair clip",
+        "label": "髪 clip",
         "text": "hair_clip"
       }
     ]
@@ -1260,7 +1260,7 @@ const CATEGORIES = [
         "text": "blonde_hair"
       },
       {
-        "label": "brown hair",
+        "label": "茶髪",
         "text": "brown_hair"
       },
       {
@@ -1268,47 +1268,47 @@ const CATEGORIES = [
         "text": "black_hair"
       },
       {
-        "label": "white hair",
+        "label": "白髪",
         "text": "white_hair"
       },
       {
-        "label": "grey hair",
+        "label": "灰 髪",
         "text": "grey_hair"
       },
       {
-        "label": "red hair",
+        "label": "赤 髪",
         "text": "red_hair"
       },
       {
-        "label": "pink hair",
+        "label": "ピンク 髪",
         "text": "pink_hair"
       },
       {
-        "label": "blue hair",
+        "label": "青 髪",
         "text": "blue_hair"
       },
       {
-        "label": "green hair",
+        "label": "緑 髪",
         "text": "green_hair"
       },
       {
-        "label": "purple hair",
+        "label": "紫 髪",
         "text": "purple_hair"
       },
       {
-        "label": "orange hair",
+        "label": "橙 髪",
         "text": "orange_hair"
       },
       {
-        "label": "multicolored hair",
+        "label": "multicolo赤 髪",
         "text": "multicolored_hair"
       },
       {
-        "label": "gradient hair",
+        "label": "gradient 髪",
         "text": "gradient_hair"
       },
       {
-        "label": "streaked hair",
+        "label": "streaked 髪",
         "text": "streaked_hair"
       }
     ]
@@ -1317,47 +1317,47 @@ const CATEGORIES = [
     "name": "髪型",
     "tags": [
       {
-        "label": "straight hair",
+        "label": "straight 髪",
         "text": "straight_hair"
       },
       {
-        "label": "wavy hair",
+        "label": "wavy 髪",
         "text": "wavy_hair"
       },
       {
-        "label": "curly hair",
+        "label": "curly 髪",
         "text": "curly_hair"
       },
       {
-        "label": "messy hair",
+        "label": "messy 髪",
         "text": "messy_hair"
       },
       {
-        "label": "twin tails",
+        "label": "ツインテール",
         "text": "twin_tails"
       },
       {
-        "label": "side ponytail",
+        "label": "side ポニーテール",
         "text": "side_ponytail"
       },
       {
-        "label": "high ponytail",
+        "label": "high ポニーテール",
         "text": "high_ponytail"
       },
       {
-        "label": "low ponytail",
+        "label": "low ポニーテール",
         "text": "low_ponytail"
       },
       {
-        "label": "twin braids",
+        "label": "twin 三つ編みs",
         "text": "twin_braids"
       },
       {
-        "label": "single braid",
+        "label": "single 三つ編み",
         "text": "single_braid"
       },
       {
-        "label": "french braid",
+        "label": "french 三つ編み",
         "text": "french_braid"
       },
       {
@@ -1369,11 +1369,11 @@ const CATEGORIES = [
         "text": "twin_buns"
       },
       {
-        "label": "hair bun",
+        "label": "髪 bun",
         "text": "hair_bun"
       },
       {
-        "label": "drill hair",
+        "label": "drill 髪",
         "text": "drill_hair"
       },
       {
@@ -1385,7 +1385,7 @@ const CATEGORIES = [
         "text": "ahoge"
       },
       {
-        "label": "antenna hair",
+        "label": "antenna 髪",
         "text": "antenna_hair"
       },
       {
@@ -1401,11 +1401,11 @@ const CATEGORIES = [
         "text": "parted_bangs"
       },
       {
-        "label": "hair over shoulder",
+        "label": "髪 over shoulder",
         "text": "hair_over_shoulder"
       },
       {
-        "label": "hair flaps",
+        "label": "髪 flaps",
         "text": "hair_flaps"
       }
     ]
@@ -1414,15 +1414,15 @@ const CATEGORIES = [
     "name": "手",
     "tags": [
       {
-        "label": "hands",
+        "label": "手",
         "text": "hands"
       },
       {
-        "label": "open hands",
+        "label": "open 手",
         "text": "open_hands"
       },
       {
-        "label": "clenched hands",
+        "label": "clenched 手",
         "text": "clenched_hands"
       },
       {
@@ -1438,11 +1438,11 @@ const CATEGORIES = [
         "text": "hand_on_own_chest"
       },
       {
-        "label": "hand on own face",
+        "label": "hand on own 顔",
         "text": "hand_on_own_face"
       },
       {
-        "label": "hand between legs",
+        "label": "hand between 足",
         "text": "hand_between_legs"
       },
       {
@@ -1466,7 +1466,7 @@ const CATEGORIES = [
         "text": "middle_finger"
       },
       {
-        "label": "heart hands",
+        "label": "heart 手",
         "text": "heart_hands"
       },
       {
@@ -1474,7 +1474,7 @@ const CATEGORIES = [
         "text": "finger_gun"
       },
       {
-        "label": "holding hands",
+        "label": "holding 手",
         "text": "holding_hands"
       }
     ]
@@ -1523,7 +1523,7 @@ const CATEGORIES = [
         "text": "saluting"
       },
       {
-        "label": "heart hands",
+        "label": "heart 手",
         "text": "heart_hands"
       },
       {
@@ -1543,11 +1543,11 @@ const CATEGORIES = [
         "text": "hand_on_chin"
       },
       {
-        "label": "arms crossed",
+        "label": "腕 crossed",
         "text": "arms_crossed"
       },
       {
-        "label": "hands on hips",
+        "label": "手 on hips",
         "text": "hands_on_hips"
       }
     ]
@@ -1556,7 +1556,7 @@ const CATEGORIES = [
     "name": "足",
     "tags": [
       {
-        "label": "feet",
+        "label": "足",
         "text": "feet"
       },
       {
@@ -1584,15 +1584,15 @@ const CATEGORIES = [
         "text": "foot_up"
       },
       {
-        "label": "crossed legs",
+        "label": "crossed 足",
         "text": "crossed_legs"
       },
       {
-        "label": "legs together",
+        "label": "足 together",
         "text": "legs_together"
       },
       {
-        "label": "spread legs",
+        "label": "spread 足",
         "text": "spread_legs"
       },
       {
@@ -1600,7 +1600,7 @@ const CATEGORIES = [
         "text": "one_leg_up"
       },
       {
-        "label": "both legs up",
+        "label": "both 足 up",
         "text": "both_legs_up"
       }
     ]
@@ -1617,12 +1617,12 @@ const CATEGORIES = [
         "text": "collar"
       },
       {
-        "label": "choker",
+        "label": "チョーカー",
         "base": "choker",
         "clothing": true
       },
       {
-        "label": "necktie",
+        "label": "ネクタイ",
         "base": "necktie",
         "clothing": true
       },
@@ -1631,12 +1631,12 @@ const CATEGORIES = [
         "text": "bowtie"
       },
       {
-        "label": "scarf",
+        "label": "スカーフ",
         "base": "scarf",
         "clothing": true
       },
       {
-        "label": "neck ribbon",
+        "label": "neck リボン",
         "text": "neck_ribbon"
       },
       {
@@ -1669,7 +1669,7 @@ const CATEGORIES = [
         "text": "on_bed"
       },
       {
-        "label": "on chair",
+        "label": "on c髪",
         "text": "on_chair"
       },
       {
@@ -1697,7 +1697,7 @@ const CATEGORIES = [
         "text": "on_ground"
       },
       {
-        "label": "on grass",
+        "label": "on grお尻",
         "text": "on_grass"
       },
       {
@@ -1717,15 +1717,15 @@ const CATEGORIES = [
         "text": "against_wall"
       },
       {
-        "label": "sitting on",
+        "label": "座っている on",
         "text": "sitting_on"
       },
       {
-        "label": "lying on",
+        "label": "寝ている on",
         "text": "lying_on"
       },
       {
-        "label": "standing on",
+        "label": "立っている on",
         "text": "standing_on"
       }
     ]
@@ -1746,7 +1746,7 @@ const CATEGORIES = [
         "text": "lying"
       },
       {
-        "label": "kneeling",
+        "label": "膝立ち",
         "text": "kneeling"
       },
       {
@@ -1774,31 +1774,31 @@ const CATEGORIES = [
         "text": "arched_back"
       },
       {
-        "label": "bent over",
+        "label": "前かがみ",
         "text": "bent_over"
       },
       {
-        "label": "hands on knees",
+        "label": "手 on knees",
         "text": "hands_on_knees"
       },
       {
-        "label": "arms behind back",
+        "label": "腕 behind back",
         "text": "arms_behind_back"
       },
       {
-        "label": "arms up",
+        "label": "腕 up",
         "text": "arms_up"
       },
       {
-        "label": "arms behind head",
+        "label": "腕 behind head",
         "text": "arms_behind_head"
       },
       {
-        "label": "legs crossed",
+        "label": "足 crossed",
         "text": "legs_crossed"
       },
       {
-        "label": "legs apart",
+        "label": "足 apart",
         "text": "legs_apart"
       }
     ]
@@ -1835,7 +1835,7 @@ const CATEGORIES = [
         "text": "shaved_pussy"
       },
       {
-        "label": "pubic hair",
+        "label": "陰毛",
         "text": "pubic_hair"
       },
       {
@@ -1986,55 +1986,55 @@ const CATEGORIES = [
         "text": "goggles"
       },
       {
-        "label": "glasses",
+        "label": "glお尻es",
         "text": "glasses"
       },
       {
-        "label": "hairband",
+        "label": "髪band",
         "text": "hairband"
       },
       {
-        "label": "hair ornament",
+        "label": "髪 ornament",
         "text": "hair_ornament"
       },
       {
-        "label": "hair beads",
+        "label": "髪 beads",
         "text": "hair_beads"
       },
       {
-        "label": "hair bobbles",
+        "label": "髪 bobbles",
         "text": "hair_bobbles"
       },
       {
-        "label": "hair bow",
+        "label": "髪 bow",
         "text": "hair_bow"
       },
       {
-        "label": "hairclip",
+        "label": "髪clip",
         "text": "hairclip"
       },
       {
-        "label": "hair flower",
+        "label": "髪 flower",
         "text": "hair_flower"
       },
       {
-        "label": "hair ribbon",
+        "label": "髪 リボン",
         "text": "hair_ribbon"
       },
       {
-        "label": "tress ribbon",
+        "label": "tress リボン",
         "text": "tress_ribbon"
       },
       {
-        "label": "hair scrunchie",
+        "label": "髪 scrunchie",
         "text": "hair_scrunchie"
       },
       {
-        "label": "hair stick",
+        "label": "髪 stick",
         "text": "hair_stick"
       },
       {
-        "label": "hair tubes",
+        "label": "髪 tubes",
         "text": "hair_tubes"
       },
       {
@@ -2075,7 +2075,7 @@ const CATEGORIES = [
         "text": "headset"
       },
       {
-        "label": "headscarf",
+        "label": "headスカーフ",
         "text": "headscarf"
       },
       {
@@ -2103,11 +2103,11 @@ const CATEGORIES = [
         "text": "laurel_crown"
       },
       {
-        "label": "safety glasses",
+        "label": "safety glお尻es",
         "text": "safety_glasses"
       },
       {
-        "label": "sunglasses",
+        "label": "sunglお尻es",
         "text": "sunglasses"
       },
       {
@@ -2147,7 +2147,7 @@ const CATEGORIES = [
         "text": "chinstrap"
       },
       {
-        "label": "choker",
+        "label": "チョーカー",
         "base": "choker",
         "clothing": true
       },
@@ -2200,7 +2200,7 @@ const CATEGORIES = [
         "text": "necklace"
       },
       {
-        "label": "neck ribbon",
+        "label": "neck リボン",
         "text": "neck_ribbon"
       },
       {
@@ -2208,7 +2208,7 @@ const CATEGORIES = [
         "text": "neck_ring"
       },
       {
-        "label": "necktie",
+        "label": "ネクタイ",
         "base": "necktie",
         "clothing": true
       },
@@ -2217,12 +2217,12 @@ const CATEGORIES = [
         "text": "tie_clip"
       },
       {
-        "label": "scarf",
+        "label": "スカーフ",
         "base": "scarf",
         "clothing": true
       },
       {
-        "label": "scarf choker",
+        "label": "スカーフ チョーカー",
         "text": "scarf_choker"
       },
       {
@@ -2254,7 +2254,7 @@ const CATEGORIES = [
         "text": "armlet"
       },
       {
-        "label": "arm ribbon",
+        "label": "arm リボン",
         "text": "arm_ribbon"
       },
       {
@@ -2262,11 +2262,11 @@ const CATEGORIES = [
         "text": "arm_warmers"
       },
       {
-        "label": "bracelet",
+        "label": "ブラcelet",
         "text": "bracelet"
       },
       {
-        "label": "bracer",
+        "label": "ブラcer",
         "text": "bracer"
       },
       {
@@ -2371,11 +2371,11 @@ const CATEGORIES = [
         "text": "leg_belt"
       },
       {
-        "label": "leg ribbon",
+        "label": "leg リボン",
         "text": "leg_ribbon"
       },
       {
-        "label": "thigh ribbon",
+        "label": "thigh リボン",
         "text": "thigh_ribbon"
       },
       {
@@ -2387,7 +2387,7 @@ const CATEGORIES = [
         "text": "legwear_garter"
       },
       {
-        "label": "loose socks",
+        "label": "loose ソックス",
         "text": "loose_socks"
       },
       {
@@ -2439,12 +2439,12 @@ const CATEGORIES = [
         "text": "bustle"
       },
       {
-        "label": "cape",
+        "label": "ケープ",
         "base": "cape",
         "clothing": true
       },
       {
-        "label": "capelet",
+        "label": "ケープlet",
         "base": "capelet",
         "clothing": true
       },
@@ -2526,7 +2526,7 @@ const CATEGORIES = [
         "text": "shimenawa"
       },
       {
-        "label": "shirt stay",
+        "label": "シャツ stay",
         "text": "shirt_stay"
       },
       {
@@ -2534,7 +2534,7 @@ const CATEGORIES = [
         "text": "suspenders"
       },
       {
-        "label": "sweater guard",
+        "label": "セーター guard",
         "text": "sweater_guard"
       },
       {
@@ -2542,7 +2542,7 @@ const CATEGORIES = [
         "text": "underbust"
       },
       {
-        "label": "waist cape",
+        "label": "waist ケープ",
         "text": "waist_cape"
       },
       {
@@ -2554,7 +2554,7 @@ const CATEGORIES = [
         "text": "bling"
       },
       {
-        "label": "body jewelry",
+        "label": "体 jewelry",
         "text": "body_jewelry"
       },
       {
@@ -2566,7 +2566,7 @@ const CATEGORIES = [
         "text": "cameo_(jewelry)"
       },
       {
-        "label": "chatelaine",
+        "label": "c帽子elaine",
         "text": "chatelaine"
       },
       {
@@ -2682,7 +2682,7 @@ const CATEGORIES = [
         "text": "pom_pom_(clothes)"
       },
       {
-        "label": "ribbon",
+        "label": "リボン",
         "base": "ribbon",
         "clothing": true
       },
@@ -2699,7 +2699,7 @@ const CATEGORIES = [
         "text": "studs"
       },
       {
-        "label": "tassel",
+        "label": "tお尻el",
         "text": "tassel"
       },
       {
@@ -2792,19 +2792,19 @@ const CATEGORIES = [
         "text": "crown"
       },
       {
-        "label": "hair bow",
+        "label": "髪 bow",
         "text": "hair_bow"
       },
       {
-        "label": "hair ribbon",
+        "label": "髪 リボン",
         "text": "hair_ribbon"
       },
       {
-        "label": "hair tie",
+        "label": "髪 tie",
         "text": "hair_tie"
       },
       {
-        "label": "hairband",
+        "label": "髪band",
         "text": "hairband"
       },
       {
@@ -2817,11 +2817,11 @@ const CATEGORIES = [
         "text": "headband"
       },
       {
-        "label": "headdress",
+        "label": "headドレス",
         "text": "headdress"
       },
       {
-        "label": "headscarf",
+        "label": "headスカーフ",
         "text": "headscarf"
       },
       {
@@ -2837,7 +2837,7 @@ const CATEGORIES = [
         "text": "wimple"
       },
       {
-        "label": "blouse",
+        "label": "ブラウス",
         "base": "blouse",
         "clothing": true
       },
@@ -2859,12 +2859,12 @@ const CATEGORIES = [
         "clothing": true
       },
       {
-        "label": "coat",
+        "label": "コート",
         "base": "coat",
         "clothing": true
       },
       {
-        "label": "compression shirt",
+        "label": "compression シャツ",
         "text": "compression_shirt"
       },
       {
@@ -2886,12 +2886,12 @@ const CATEGORIES = [
         "text": "halterneck"
       },
       {
-        "label": "hoodie",
+        "label": "パーカー",
         "base": "hoodie",
         "clothing": true
       },
       {
-        "label": "jacket",
+        "label": "ジャケット",
         "base": "jacket",
         "clothing": true
       },
@@ -2934,11 +2934,11 @@ const CATEGORIES = [
         "text": "shrug_(clothing)"
       },
       {
-        "label": "surcoat",
+        "label": "surコート",
         "text": "surcoat"
       },
       {
-        "label": "sweater",
+        "label": "セーター",
         "base": "sweater",
         "clothing": true
       },
@@ -2947,11 +2947,11 @@ const CATEGORIES = [
         "text": "tabard"
       },
       {
-        "label": "tailcoat",
+        "label": "tailコート",
         "text": "tailcoat"
       },
       {
-        "label": "tank top",
+        "label": "タンクトップ",
         "base": "tank_top",
         "clothing": true
       },
@@ -2986,7 +2986,7 @@ const CATEGORIES = [
         "text": "kilt"
       },
       {
-        "label": "pants",
+        "label": "パンツ",
         "base": "pants",
         "clothing": true
       },
@@ -2995,7 +2995,7 @@ const CATEGORIES = [
         "text": "pelvic_curtain"
       },
       {
-        "label": "petticoat",
+        "label": "pettiコート",
         "text": "petticoat"
       },
       {
@@ -3003,7 +3003,7 @@ const CATEGORIES = [
         "text": "sarong"
       },
       {
-        "label": "shorts",
+        "label": "ショートパンツ",
         "base": "shorts",
         "clothing": true
       },
@@ -3013,12 +3013,12 @@ const CATEGORIES = [
         "clothing": true
       },
       {
-        "label": "kneehighs",
+        "label": "ニーソックス",
         "base": "kneehighs",
         "clothing": true
       },
       {
-        "label": "leggings",
+        "label": "レギンス",
         "base": "leggings",
         "clothing": true
       },
@@ -3027,7 +3027,7 @@ const CATEGORIES = [
         "text": "leg_warmers"
       },
       {
-        "label": "over-kneehighs",
+        "label": "over-ニーソックス",
         "text": "over-kneehighs"
       },
       {
@@ -3045,17 +3045,17 @@ const CATEGORIES = [
         "clothing": true
       },
       {
-        "label": "shoes",
+        "label": "靴",
         "base": "shoes",
         "clothing": true
       },
       {
-        "label": "boots",
+        "label": "ブーツ",
         "base": "boots",
         "clothing": true
       },
       {
-        "label": "dress shoes",
+        "label": "ドレス 靴",
         "text": "dress_shoes"
       },
       {
@@ -3067,11 +3067,11 @@ const CATEGORIES = [
         "text": "clogs"
       },
       {
-        "label": "footwear ribbon",
+        "label": "footwear リボン",
         "text": "footwear_ribbon"
       },
       {
-        "label": "high heels",
+        "label": "ハイヒール",
         "base": "high_heels",
         "clothing": true
       },
@@ -3080,11 +3080,11 @@ const CATEGORIES = [
         "text": "mary_janes"
       },
       {
-        "label": "pointy boots",
+        "label": "pointy ブーツ",
         "text": "pointy_boots"
       },
       {
-        "label": "pointy shoes",
+        "label": "pointy 靴",
         "text": "pointy_shoes"
       },
       {
@@ -3092,15 +3092,15 @@ const CATEGORIES = [
         "text": "sandals"
       },
       {
-        "label": "monk shoes",
+        "label": "monk 靴",
         "text": "monk_shoes"
       },
       {
-        "label": "open-toe boots",
+        "label": "open-toe ブーツ",
         "text": "open-toe_boots"
       },
       {
-        "label": "open-toe shoes",
+        "label": "open-toe 靴",
         "text": "open-toe_shoes"
       },
       {
@@ -3116,7 +3116,7 @@ const CATEGORIES = [
         "text": "uwabaki"
       },
       {
-        "label": "apron",
+        "label": "エプロン",
         "base": "apron",
         "clothing": true
       },
@@ -3130,12 +3130,12 @@ const CATEGORIES = [
         "text": "band_uniform"
       },
       {
-        "label": "cape",
+        "label": "ケープ",
         "base": "cape",
         "clothing": true
       },
       {
-        "label": "cassock",
+        "label": "cお尻ock",
         "text": "cassock"
       },
       {
@@ -3217,7 +3217,7 @@ const CATEGORIES = [
         "text": "santa_costume"
       },
       {
-        "label": "school uniform",
+        "label": "学校 uniform",
         "base": "school_uniform",
         "clothing": true
       },
@@ -3250,11 +3250,11 @@ const CATEGORIES = [
         "text": "bikesuit"
       },
       {
-        "label": "bodystocking",
+        "label": "体stocking",
         "text": "bodystocking"
       },
       {
-        "label": "bodysuit",
+        "label": "体suit",
         "base": "bodysuit",
         "clothing": true
       },
@@ -3378,7 +3378,7 @@ const CATEGORIES = [
         "text": "camouflage"
       },
       {
-        "label": "checkered",
+        "label": "checke赤",
         "text": "checkered"
       },
       {
@@ -3474,7 +3474,7 @@ const CATEGORIES = [
         "text": "clothing_cutout"
       },
       {
-        "label": "dress flower",
+        "label": "ドレス flower",
         "text": "dress_flower"
       },
       {
@@ -3494,7 +3494,7 @@ const CATEGORIES = [
         "text": "gathers"
       },
       {
-        "label": "gold trim",
+        "label": "金 trim",
         "text": "gold_trim"
       },
       {
@@ -3506,7 +3506,7 @@ const CATEGORIES = [
         "text": "pom_pom_(clothes)"
       },
       {
-        "label": "ribbon trim",
+        "label": "リボン trim",
         "text": "ribbon_trim"
       },
       {
@@ -3514,11 +3514,11 @@ const CATEGORIES = [
         "text": "see-through_clothes"
       },
       {
-        "label": "silver trim",
+        "label": "銀 trim",
         "text": "silver_trim"
       },
       {
-        "label": "taut shirt",
+        "label": "taut シャツ",
         "text": "taut_shirt"
       },
       {
@@ -3526,7 +3526,7 @@ const CATEGORIES = [
         "text": "torn_clothes"
       },
       {
-        "label": "white trim",
+        "label": "白 trim",
         "text": "white_trim"
       },
       {
@@ -3547,19 +3547,19 @@ const CATEGORIES = [
     "name": "手の装具",
     "tags": [
       {
-        "label": "elbow gloves",
+        "label": "elbow 手袋",
         "text": "elbow_gloves"
       },
       {
-        "label": "fingerless gloves",
+        "label": "fingerless 手袋",
         "text": "fingerless_gloves"
       },
       {
-        "label": "partially fingerless gloves",
+        "label": "partially fingerless 手袋",
         "text": "partially_fingerless_gloves"
       },
       {
-        "label": "fold-over gloves",
+        "label": "fold-over 手袋",
         "text": "fold-over_gloves"
       },
       {
@@ -3567,11 +3567,11 @@ const CATEGORIES = [
         "text": "glove_cuffs"
       },
       {
-        "label": "half gloves",
+        "label": "half 手袋",
         "text": "half_gloves"
       },
       {
-        "label": "paw gloves",
+        "label": "paw 手袋",
         "text": "paw_gloves"
       },
       {
@@ -3579,15 +3579,15 @@ const CATEGORIES = [
         "text": "cat_paws"
       },
       {
-        "label": "torn gloves",
+        "label": "torn 手袋",
         "text": "torn_gloves"
       },
       {
-        "label": "layered gloves",
+        "label": "laye赤 手袋",
         "text": "layered_gloves"
       },
       {
-        "label": "cross-laced gloves",
+        "label": "cross-laced 手袋",
         "text": "cross-laced_gloves"
       },
       {
@@ -3599,7 +3599,7 @@ const CATEGORIES = [
         "text": "single_glove"
       },
       {
-        "label": "mismatched gloves",
+        "label": "mismatched 手袋",
         "text": "mismatched_gloves"
       },
       {
@@ -3611,7 +3611,7 @@ const CATEGORIES = [
         "text": "single_fingerless_glove"
       },
       {
-        "label": "uneven gloves",
+        "label": "uneven 手袋",
         "text": "uneven_gloves"
       },
       {
@@ -3619,7 +3619,7 @@ const CATEGORIES = [
         "text": "yugake"
       },
       {
-        "label": "unworn gloves",
+        "label": "unworn 手袋",
         "text": "unworn_gloves"
       },
       {
@@ -3635,59 +3635,59 @@ const CATEGORIES = [
         "text": "falconry_glove"
       },
       {
-        "label": "aqua gloves",
+        "label": "アクア 手袋",
         "text": "aqua_gloves"
       },
       {
-        "label": "black gloves",
+        "label": "黒 手袋",
         "text": "black_gloves"
       },
       {
-        "label": "blue gloves",
+        "label": "青 手袋",
         "text": "blue_gloves"
       },
       {
-        "label": "brown gloves",
+        "label": "茶 手袋",
         "text": "brown_gloves"
       },
       {
-        "label": "green gloves",
+        "label": "緑 手袋",
         "text": "green_gloves"
       },
       {
-        "label": "grey gloves",
+        "label": "灰 手袋",
         "text": "grey_gloves"
       },
       {
-        "label": "multicolored gloves",
+        "label": "multicolo赤 手袋",
         "text": "multicolored_gloves"
       },
       {
-        "label": "orange gloves",
+        "label": "橙 手袋",
         "text": "orange_gloves"
       },
       {
-        "label": "pink gloves",
+        "label": "ピンク 手袋",
         "text": "pink_gloves"
       },
       {
-        "label": "purple gloves",
+        "label": "紫 手袋",
         "text": "purple_gloves"
       },
       {
-        "label": "red gloves",
+        "label": "赤 手袋",
         "text": "red_gloves"
       },
       {
-        "label": "white gloves",
+        "label": "白 手袋",
         "text": "white_gloves"
       },
       {
-        "label": "yellow gloves",
+        "label": "黄 手袋",
         "text": "yellow_gloves"
       },
       {
-        "label": "mechanical hands",
+        "label": "mechanical 手",
         "text": "mechanical_hands"
       },
       {
@@ -3695,7 +3695,7 @@ const CATEGORIES = [
         "text": "baseball_mitt"
       },
       {
-        "label": "boxing gloves",
+        "label": "boxing 手袋",
         "text": "boxing_gloves"
       },
       {
@@ -3784,51 +3784,51 @@ const CATEGORIES = [
     "name": "頭の装具",
     "tags": [
       {
-        "label": "aqua hat",
+        "label": "アクア 帽子",
         "text": "aqua_hat"
       },
       {
-        "label": "black hat",
+        "label": "黒 帽子",
         "text": "black_hat"
       },
       {
-        "label": "blue hat",
+        "label": "青 帽子",
         "text": "blue_hat"
       },
       {
-        "label": "brown hat",
+        "label": "茶 帽子",
         "text": "brown_hat"
       },
       {
-        "label": "green hat",
+        "label": "緑 帽子",
         "text": "green_hat"
       },
       {
-        "label": "grey hat",
+        "label": "灰 帽子",
         "text": "grey_hat"
       },
       {
-        "label": "orange hat",
+        "label": "橙 帽子",
         "text": "orange_hat"
       },
       {
-        "label": "pink hat",
+        "label": "ピンク 帽子",
         "text": "pink_hat"
       },
       {
-        "label": "purple hat",
+        "label": "紫 帽子",
         "text": "purple_hat"
       },
       {
-        "label": "red hat",
+        "label": "赤 帽子",
         "text": "red_hat"
       },
       {
-        "label": "white hat",
+        "label": "白 帽子",
         "text": "white_hat"
       },
       {
-        "label": "yellow hat",
+        "label": "黄 帽子",
         "text": "yellow_hat"
       },
       {
@@ -3884,39 +3884,39 @@ const CATEGORIES = [
         "text": "bicorne"
       },
       {
-        "label": "boater hat",
+        "label": "boater 帽子",
         "text": "boater_hat"
       },
       {
-        "label": "boonie hat",
+        "label": "boonie 帽子",
         "text": "boonie_hat"
       },
       {
-        "label": "bowler hat",
+        "label": "bowler 帽子",
         "text": "bowler_hat"
       },
       {
-        "label": "bucket hat",
+        "label": "bucket 帽子",
         "text": "bucket_hat"
       },
       {
-        "label": "campaign hat",
+        "label": "campaign 帽子",
         "text": "campaign_hat"
       },
       {
-        "label": "cavalier hat",
+        "label": "cavalier 帽子",
         "text": "cavalier_hat"
       },
       {
-        "label": "cloche hat",
+        "label": "cloche 帽子",
         "text": "cloche_hat"
       },
       {
-        "label": "cowboy hat",
+        "label": "cowboy 帽子",
         "text": "cowboy_hat"
       },
       {
-        "label": "straw hat",
+        "label": "straw 帽子",
         "text": "straw_hat"
       },
       {
@@ -3936,7 +3936,7 @@ const CATEGORIES = [
         "text": "flat_cap"
       },
       {
-        "label": "gat (hat)",
+        "label": "gat (帽子)",
         "text": "gat_(hat)"
       },
       {
@@ -3948,11 +3948,11 @@ const CATEGORIES = [
         "text": "mob_cap"
       },
       {
-        "label": "picture hat",
+        "label": "picture 帽子",
         "text": "picture_hat"
       },
       {
-        "label": "pirate hat",
+        "label": "pirate 帽子",
         "text": "pirate_hat"
       },
       {
@@ -3960,11 +3960,11 @@ const CATEGORIES = [
         "text": "pith_helmet"
       },
       {
-        "label": "porkpie hat",
+        "label": "porkpie 帽子",
         "text": "porkpie_hat"
       },
       {
-        "label": "shampoo hat",
+        "label": "shampoo 帽子",
         "text": "shampoo_hat"
       },
       {
@@ -3972,11 +3972,11 @@ const CATEGORIES = [
         "text": "sombrero"
       },
       {
-        "label": "sun hat",
+        "label": "sun 帽子",
         "text": "sun_hat"
       },
       {
-        "label": "top hat",
+        "label": "top 帽子",
         "text": "top_hat"
       },
       {
@@ -3988,19 +3988,19 @@ const CATEGORIES = [
         "text": "trilby"
       },
       {
-        "label": "tulip hat",
+        "label": "tulip 帽子",
         "text": "tulip_hat"
       },
       {
-        "label": "witch hat",
+        "label": "witch 帽子",
         "text": "witch_hat"
       },
       {
-        "label": "wizard hat",
+        "label": "wizard 帽子",
         "text": "wizard_hat"
       },
       {
-        "label": "ayam hat",
+        "label": "ayam 帽子",
         "text": "ayam_hat"
       },
       {
@@ -4016,7 +4016,7 @@ const CATEGORIES = [
         "text": "beret"
       },
       {
-        "label": "chef hat",
+        "label": "chef 帽子",
         "text": "chef_hat"
       },
       {
@@ -4024,11 +4024,11 @@ const CATEGORIES = [
         "text": "coif"
       },
       {
-        "label": "dixie cup hat",
+        "label": "dixie cup 帽子",
         "text": "dixie_cup_hat"
       },
       {
-        "label": "donald duck sailor hat",
+        "label": "donald duck sailor 帽子",
         "text": "donald_duck_sailor_hat"
       },
       {
@@ -4036,15 +4036,15 @@ const CATEGORIES = [
         "text": "dunce_cap"
       },
       {
-        "label": "fez hat",
+        "label": "fez 帽子",
         "text": "fez_hat"
       },
       {
-        "label": "flight attendant hat",
+        "label": "flight attendant 帽子",
         "text": "flight_attendant_hat"
       },
       {
-        "label": "fur hat",
+        "label": "fur 帽子",
         "text": "fur_hat"
       },
       {
@@ -4080,7 +4080,7 @@ const CATEGORIES = [
         "text": "nurse_cap"
       },
       {
-        "label": "party hat",
+        "label": "party 帽子",
         "text": "party_hat"
       },
       {
@@ -4088,7 +4088,7 @@ const CATEGORIES = [
         "text": "papakha"
       },
       {
-        "label": "pillbox hat",
+        "label": "pillbox 帽子",
         "text": "pillbox_hat"
       },
       {
@@ -4100,7 +4100,7 @@ const CATEGORIES = [
         "text": "guapi_mao"
       },
       {
-        "label": "sailor hat",
+        "label": "sailor 帽子",
         "text": "sailor_hat"
       },
       {
@@ -4108,7 +4108,7 @@ const CATEGORIES = [
         "text": "sajkaca"
       },
       {
-        "label": "santa hat",
+        "label": "santa 帽子",
         "text": "santa_hat"
       },
       {
@@ -4124,11 +4124,11 @@ const CATEGORIES = [
         "text": "tate_eboshi"
       },
       {
-        "label": "tengai (hat)",
+        "label": "tengai (帽子)",
         "text": "tengai_(hat)"
       },
       {
-        "label": "tokin hat",
+        "label": "tokin 帽子",
         "text": "tokin_hat"
       },
       {
@@ -4180,7 +4180,7 @@ const CATEGORIES = [
         "text": "fishbowl_helmet"
       },
       {
-        "label": "hard hat",
+        "label": "hard 帽子",
         "text": "hard_hat"
       },
       {
@@ -4260,7 +4260,7 @@ const CATEGORIES = [
         "text": "bonnet"
       },
       {
-        "label": "dalachi (headdress)",
+        "label": "dalachi (headドレス)",
         "text": "dalachi_(headdress)"
       },
       {
@@ -4268,7 +4268,7 @@ const CATEGORIES = [
         "text": "futou"
       },
       {
-        "label": "headscarf",
+        "label": "headスカーフ",
         "text": "headscarf"
       },
       {
@@ -4320,19 +4320,19 @@ const CATEGORIES = [
         "text": "veil"
       },
       {
-        "label": "zhuang hat",
+        "label": "zhuang 帽子",
         "text": "zhuang_hat"
       },
       {
-        "label": "animal hat",
+        "label": "animal 帽子",
         "text": "animal_hat"
       },
       {
-        "label": "eggshell hat",
+        "label": "eggshell 帽子",
         "text": "eggshell_hat"
       },
       {
-        "label": "pumpkin hat",
+        "label": "pumpkin 帽子",
         "text": "pumpkin_hat"
       },
       {
@@ -4340,7 +4340,7 @@ const CATEGORIES = [
         "text": "adjusting_headwear"
       },
       {
-        "label": "backwards hat",
+        "label": "backwards 帽子",
         "text": "backwards_hat"
       },
       {
@@ -4348,31 +4348,31 @@ const CATEGORIES = [
         "text": "hand_on_headwear"
       },
       {
-        "label": "hat basket",
+        "label": "帽子 basket",
         "text": "hat_basket"
       },
       {
-        "label": "hat loss",
+        "label": "帽子 loss",
         "text": "hat_loss"
       },
       {
-        "label": "hat on chest",
+        "label": "帽子 on chest",
         "text": "hat_on_chest"
       },
       {
-        "label": "hat over eyes",
+        "label": "帽子 over 目",
         "text": "hat_over_eyes"
       },
       {
-        "label": "hat over one eye",
+        "label": "帽子 over one eye",
         "text": "hat_over_one_eye"
       },
       {
-        "label": "hat tip",
+        "label": "帽子 tip",
         "text": "hat_tip"
       },
       {
-        "label": "holding unworn hat",
+        "label": "holding unworn 帽子",
         "text": "holding_unworn_hat"
       },
       {
@@ -4396,11 +4396,11 @@ const CATEGORIES = [
         "text": "tilted_headwear"
       },
       {
-        "label": "torn hat",
+        "label": "torn 帽子",
         "text": "torn_hat"
       },
       {
-        "label": "unworn hat",
+        "label": "unworn 帽子",
         "text": "unworn_hat"
       },
       {
@@ -4416,27 +4416,27 @@ const CATEGORIES = [
         "text": "chinstrap"
       },
       {
-        "label": "hat bow",
+        "label": "帽子 bow",
         "text": "hat_bow"
       },
       {
-        "label": "hat feather",
+        "label": "帽子 feather",
         "text": "hat_feather"
       },
       {
-        "label": "hat flower",
+        "label": "帽子 flower",
         "text": "hat_flower"
       },
       {
-        "label": "hat ornament",
+        "label": "帽子 ornament",
         "text": "hat_ornament"
       },
       {
-        "label": "hat ribbon",
+        "label": "帽子 リボン",
         "text": "hat_ribbon"
       },
       {
-        "label": "hat with ears",
+        "label": "帽子 with ears",
         "text": "hat_with_ears"
       },
       {
@@ -4458,12 +4458,12 @@ const CATEGORIES = [
         "clothing": true
       },
       {
-        "label": "kneehighs",
+        "label": "ニーソックス",
         "base": "kneehighs",
         "clothing": true
       },
       {
-        "label": "over-kneehighs",
+        "label": "over-ニーソックス",
         "text": "over-kneehighs"
       },
       {
@@ -4480,7 +4480,7 @@ const CATEGORIES = [
         "text": "pantyhose"
       },
       {
-        "label": "leggings",
+        "label": "レギンス",
         "base": "leggings",
         "clothing": true
       },
@@ -4489,7 +4489,7 @@ const CATEGORIES = [
         "text": "gradient_legwear"
       },
       {
-        "label": "multicolored legwear",
+        "label": "multicolo赤 legwear",
         "text": "multicolored legwear"
       },
       {
@@ -4505,7 +4505,7 @@ const CATEGORIES = [
         "text": "camouflage_legwear"
       },
       {
-        "label": "checkered legwear",
+        "label": "checke赤 legwear",
         "text": "checkered_legwear"
       },
       {
@@ -4529,7 +4529,7 @@ const CATEGORIES = [
         "text": "aran_legwear"
       },
       {
-        "label": "armored legwear",
+        "label": "armo赤 legwear",
         "text": "armored_legwear"
       },
       {
@@ -4649,11 +4649,11 @@ const CATEGORIES = [
         "text": "in_legwear"
       },
       {
-        "label": "layered legwear",
+        "label": "laye赤 legwear",
         "text": "layered_legwear"
       },
       {
-        "label": "pantyhose under shorts",
+        "label": "pantyhose under ショートパンツ",
         "text": "pantyhose_under_shorts"
       },
       {
@@ -4890,7 +4890,7 @@ const CATEGORIES = [
         "text": "wolf_mask"
       },
       {
-        "label": "zebra mask",
+        "label": "zeブラ mask",
         "text": "zebra_mask"
       },
       {
@@ -4910,7 +4910,7 @@ const CATEGORIES = [
         "text": "eyebrows_visible_through_mask"
       },
       {
-        "label": "facial hair through mask",
+        "label": "facial 髪 through mask",
         "text": "facial_hair_through_mask"
       },
       {
@@ -4938,7 +4938,7 @@ const CATEGORIES = [
         "text": "masked"
       },
       {
-        "label": "mask bikini",
+        "label": "mask ビキニ",
         "text": "mask_bikini"
       },
       {
@@ -4958,7 +4958,7 @@ const CATEGORIES = [
         "text": "mask_on_belt"
       },
       {
-        "label": "mask on hat",
+        "label": "mask on 帽子",
         "text": "mask_on_hat"
       },
       {
@@ -5002,51 +5002,51 @@ const CATEGORIES = [
         "text": "unworn_mask"
       },
       {
-        "label": "aqua mask",
+        "label": "アクア mask",
         "text": "aqua_mask"
       },
       {
-        "label": "black mask",
+        "label": "黒 mask",
         "text": "black_mask"
       },
       {
-        "label": "blue mask",
+        "label": "青 mask",
         "text": "blue_mask"
       },
       {
-        "label": "brown mask",
+        "label": "茶 mask",
         "text": "brown_mask"
       },
       {
-        "label": "green mask",
+        "label": "緑 mask",
         "text": "green_mask"
       },
       {
-        "label": "grey mask",
+        "label": "灰 mask",
         "text": "grey_mask"
       },
       {
-        "label": "orange mask",
+        "label": "橙 mask",
         "text": "orange_mask"
       },
       {
-        "label": "pink mask",
+        "label": "ピンク mask",
         "text": "pink_mask"
       },
       {
-        "label": "purple mask",
+        "label": "紫 mask",
         "text": "purple_mask"
       },
       {
-        "label": "red mask",
+        "label": "赤 mask",
         "text": "red_mask"
       },
       {
-        "label": "white mask",
+        "label": "白 mask",
         "text": "white_mask"
       },
       {
-        "label": "yellow mask",
+        "label": "黄 mask",
         "text": "yellow_mask"
       },
       {
@@ -5111,7 +5111,7 @@ const CATEGORIES = [
         "text": "bitchsuit"
       },
       {
-        "label": "bodysuit",
+        "label": "体suit",
         "base": "bodysuit",
         "clothing": true
       },
@@ -5160,7 +5160,7 @@ const CATEGORIES = [
         "text": "nose_hook"
       },
       {
-        "label": "ass cutout",
+        "label": "お尻 cutout",
         "text": "ass_cutout"
       },
       {
@@ -5185,51 +5185,51 @@ const CATEGORIES = [
     "name": "袖",
     "tags": [
       {
-        "label": "aqua sleeves",
+        "label": "アクア sleeves",
         "text": "aqua_sleeves"
       },
       {
-        "label": "black sleeves",
+        "label": "黒 sleeves",
         "text": "black_sleeves"
       },
       {
-        "label": "blue sleeves",
+        "label": "青 sleeves",
         "text": "blue_sleeves"
       },
       {
-        "label": "brown sleeves",
+        "label": "茶 sleeves",
         "text": "brown_sleeves"
       },
       {
-        "label": "green sleeves",
+        "label": "緑 sleeves",
         "text": "green_sleeves"
       },
       {
-        "label": "grey sleeves",
+        "label": "灰 sleeves",
         "text": "grey_sleeves"
       },
       {
-        "label": "orange sleeves",
+        "label": "橙 sleeves",
         "text": "orange_sleeves"
       },
       {
-        "label": "pink sleeves",
+        "label": "ピンク sleeves",
         "text": "pink_sleeves"
       },
       {
-        "label": "purple sleeves",
+        "label": "紫 sleeves",
         "text": "purple_sleeves"
       },
       {
-        "label": "red sleeves",
+        "label": "赤 sleeves",
         "text": "red_sleeves"
       },
       {
-        "label": "white sleeves",
+        "label": "白 sleeves",
         "text": "white_sleeves"
       },
       {
-        "label": "yellow sleeves",
+        "label": "黄 sleeves",
         "text": "yellow_sleeves"
       },
       {
@@ -5281,7 +5281,7 @@ const CATEGORIES = [
         "text": "juliet_sleeves"
       },
       {
-        "label": "layered sleeves",
+        "label": "laye赤 sleeves",
         "text": "layered_sleeves"
       },
       {
@@ -5321,7 +5321,7 @@ const CATEGORIES = [
         "text": "arm_out_of_sleeve"
       },
       {
-        "label": "hands in opposite sleeves",
+        "label": "手 in opposite sleeves",
         "text": "hands_in_opposite_sleeves"
       },
       {
@@ -5337,7 +5337,7 @@ const CATEGORIES = [
         "text": "grabbing_another's_sleeve"
       },
       {
-        "label": "sleeveless dress",
+        "label": "sleeveless ドレス",
         "text": "sleeveless_dress"
       },
       {
@@ -5345,11 +5345,11 @@ const CATEGORIES = [
         "text": "sleeveless_duster"
       },
       {
-        "label": "sleeveless hoodie",
+        "label": "sleeveless パーカー",
         "text": "sleeveless_hoodie"
       },
       {
-        "label": "sleeveless jacket",
+        "label": "sleeveless ジャケット",
         "text": "sleeveless_jacket"
       },
       {
@@ -5357,11 +5357,11 @@ const CATEGORIES = [
         "text": "sleeveless_kimono"
       },
       {
-        "label": "sleeveless shirt",
+        "label": "sleeveless シャツ",
         "text": "sleeveless_shirt"
       },
       {
-        "label": "sleeveless sweater",
+        "label": "sleeveless セーター",
         "text": "sleeveless_sweater"
       },
       {
@@ -5392,52 +5392,52 @@ const CATEGORIES = [
         "text": "rash_guard"
       },
       {
-        "label": "old-fashioned swimsuit",
+        "label": "old-fashioned 水着",
         "text": "old-fashioned_swimsuit"
       },
       {
-        "label": "one-piece swimsuit",
+        "label": "ワンピース水着",
         "base": "one-piece_swimsuit",
         "clothing": true
       },
       {
-        "label": "slingshot swimsuit",
+        "label": "slingshot 水着",
         "text": "slingshot_swimsuit"
       },
       {
-        "label": "bow swimsuit",
+        "label": "bow 水着",
         "text": "bow_swimsuit"
       },
       {
-        "label": "frilled one-piece swimsuit",
+        "label": "frilled ワンピース水着",
         "text": "frilled_one-piece_swimsuit"
       },
       {
-        "label": "frilled bikini",
+        "label": "frilled ビキニ",
         "text": "frilled_bikini"
       },
       {
-        "label": "highleg one-piece swimsuit",
+        "label": "highleg ワンピース水着",
         "text": "highleg_one-piece_swimsuit"
       },
       {
-        "label": "highleg bikini",
+        "label": "highleg ビキニ",
         "text": "highleg_bikini"
       },
       {
-        "label": "polka dot swimsuit",
+        "label": "polka dot 水着",
         "text": "polka_dot_swimsuit"
       },
       {
-        "label": "polka dot bikini",
+        "label": "polka dot ビキニ",
         "text": "polka_dot_bikini"
       },
       {
-        "label": "striped one-piece swimsuit",
+        "label": "striped ワンピース水着",
         "text": "striped_one-piece_swimsuit"
       },
       {
-        "label": "striped bikini",
+        "label": "striped ビキニ",
         "text": "striped_bikini"
       },
       {
@@ -5453,7 +5453,7 @@ const CATEGORIES = [
         "text": "jammers"
       },
       {
-        "label": "legskin",
+        "label": "足kin",
         "text": "legskin"
       },
       {
@@ -5473,27 +5473,27 @@ const CATEGORIES = [
         "text": "fundoshi"
       },
       {
-        "label": "adjusting swimsuit",
+        "label": "adjusting 水着",
         "text": "adjusting_swimsuit"
       },
       {
-        "label": "bikini top lift",
+        "label": "ビキニ top lift",
         "text": "bikini_top_lift"
       },
       {
-        "label": "bikini bottom only",
+        "label": "ビキニ bottom only",
         "text": "bikini_bottom_only"
       },
       {
-        "label": "bikini top only",
+        "label": "ビキニ top only",
         "text": "bikini_top_only"
       },
       {
-        "label": "hand under swimsuit",
+        "label": "hand under 水着",
         "text": "hand_under_swimsuit"
       },
       {
-        "label": "impossible swimsuit",
+        "label": "impossible 水着",
         "text": "impossible_swimsuit"
       },
       {
@@ -5501,87 +5501,87 @@ const CATEGORIES = [
         "text": "swim_cap"
       },
       {
-        "label": "swimsuit aside",
+        "label": "水着 aside",
         "text": "swimsuit_aside"
       },
       {
-        "label": "swimsuit costume",
+        "label": "水着 costume",
         "text": "swimsuit_costume"
       },
       {
-        "label": "one-piece swimsuit pull",
+        "label": "ワンピース水着 pull",
         "text": "one-piece_swimsuit_pull"
       },
       {
-        "label": "bikini bottom pull",
+        "label": "ビキニ bottom pull",
         "text": "bikini_bottom_pull"
       },
       {
-        "label": "bikini top pull",
+        "label": "ビキニ top pull",
         "text": "bikini_top_pull"
       },
       {
-        "label": "swimsuit under clothes",
+        "label": "水着 under clothes",
         "text": "swimsuit_under_clothes"
       },
       {
-        "label": "torn swimsuit",
+        "label": "torn 水着",
         "text": "torn_swimsuit"
       },
       {
-        "label": "aqua one-piece swimsuit",
+        "label": "アクア ワンピース水着",
         "text": "aqua_one-piece_swimsuit"
       },
       {
-        "label": "black one-piece swimsuit",
+        "label": "黒 ワンピース水着",
         "text": "black_one-piece_swimsuit"
       },
       {
-        "label": "blue one-piece swimsuit",
+        "label": "青 ワンピース水着",
         "text": "blue_one-piece_swimsuit"
       },
       {
-        "label": "brown one-piece swimsuit",
+        "label": "茶 ワンピース水着",
         "text": "brown_one-piece_swimsuit"
       },
       {
-        "label": "green one-piece swimsuit",
+        "label": "緑 ワンピース水着",
         "text": "green_one-piece_swimsuit"
       },
       {
-        "label": "grey one-piece swimsuit",
+        "label": "灰 ワンピース水着",
         "text": "grey_one-piece_swimsuit"
       },
       {
-        "label": "orange one-piece swimsuit",
+        "label": "橙 ワンピース水着",
         "text": "orange_one-piece_swimsuit"
       },
       {
-        "label": "pink one-piece swimsuit",
+        "label": "ピンク ワンピース水着",
         "text": "pink_one-piece_swimsuit"
       },
       {
-        "label": "red one-piece swimsuit",
+        "label": "赤 ワンピース水着",
         "text": "red_one-piece_swimsuit"
       },
       {
-        "label": "purple one-piece swimsuit",
+        "label": "紫 ワンピース水着",
         "text": "purple_one-piece_swimsuit"
       },
       {
-        "label": "white one-piece swimsuit",
+        "label": "白 ワンピース水着",
         "text": "white_one-piece_swimsuit"
       },
       {
-        "label": "yellow one-piece swimsuit",
+        "label": "黄 ワンピース水着",
         "text": "yellow_one-piece_swimsuit"
       },
       {
-        "label": "gold one-piece swimsuit",
+        "label": "金 ワンピース水着",
         "text": "gold_one-piece_swimsuit"
       },
       {
-        "label": "silver one-piece swimsuit",
+        "label": "銀 ワンピース水着",
         "text": "silver_one-piece_swimsuit"
       }
     ]
@@ -5590,47 +5590,47 @@ const CATEGORIES = [
     "name": "眼鏡・アイウェア",
     "tags": [
       {
-        "label": "aqua-framed eyewear",
+        "label": "アクア-framed eyewear",
         "text": "aqua-framed_eyewear"
       },
       {
-        "label": "black-framed eyewear",
+        "label": "黒-framed eyewear",
         "text": "black-framed_eyewear"
       },
       {
-        "label": "blue-framed eyewear",
+        "label": "青-framed eyewear",
         "text": "blue-framed_eyewear"
       },
       {
-        "label": "brown-framed eyewear",
+        "label": "茶-framed eyewear",
         "text": "brown-framed_eyewear"
       },
       {
-        "label": "green-framed eyewear",
+        "label": "緑-framed eyewear",
         "text": "green-framed_eyewear"
       },
       {
-        "label": "grey-framed eyewear",
+        "label": "灰-framed eyewear",
         "text": "grey-framed_eyewear"
       },
       {
-        "label": "orange-framed eyewear",
+        "label": "橙-framed eyewear",
         "text": "orange-framed_eyewear"
       },
       {
-        "label": "pink-framed eyewear",
+        "label": "ピンク-framed eyewear",
         "text": "pink-framed_eyewear"
       },
       {
-        "label": "purple-framed eyewear",
+        "label": "紫-framed eyewear",
         "text": "purple-framed_eyewear"
       },
       {
-        "label": "red-framed eyewear",
+        "label": "赤-framed eyewear",
         "text": "red-framed_eyewear"
       },
       {
-        "label": "white-framed eyewear",
+        "label": "白-framed eyewear",
         "text": "white-framed_eyewear"
       },
       {
@@ -5638,19 +5638,19 @@ const CATEGORIES = [
         "text": "two-tone_eyewear"
       },
       {
-        "label": "yellow-framed eyewear",
+        "label": "黄-framed eyewear",
         "text": "yellow-framed_eyewear"
       },
       {
-        "label": "aqua-tinted eyewear",
+        "label": "アクア-tinted eyewear",
         "text": "aqua-tinted_eyewear"
       },
       {
-        "label": "blue-tinted eyewear",
+        "label": "青-tinted eyewear",
         "text": "blue-tinted_eyewear"
       },
       {
-        "label": "brown-tinted eyewear",
+        "label": "茶-tinted eyewear",
         "text": "brown-tinted_eyewear"
       },
       {
@@ -5658,11 +5658,11 @@ const CATEGORIES = [
         "text": "gradient-tinted_eyewear"
       },
       {
-        "label": "green-tinted eyewear",
+        "label": "緑-tinted eyewear",
         "text": "green-tinted_eyewear"
       },
       {
-        "label": "grey-tinted eyewear",
+        "label": "灰-tinted eyewear",
         "text": "grey-tinted_eyewear"
       },
       {
@@ -5670,23 +5670,23 @@ const CATEGORIES = [
         "text": "multicolor-tinted_eyewear"
       },
       {
-        "label": "orange-tinted eyewear",
+        "label": "橙-tinted eyewear",
         "text": "orange-tinted_eyewear"
       },
       {
-        "label": "pink-tinted eyewear",
+        "label": "ピンク-tinted eyewear",
         "text": "pink-tinted_eyewear"
       },
       {
-        "label": "purple-tinted eyewear",
+        "label": "紫-tinted eyewear",
         "text": "purple-tinted_eyewear"
       },
       {
-        "label": "red-tinted eyewear",
+        "label": "赤-tinted eyewear",
         "text": "red-tinted_eyewear"
       },
       {
-        "label": "yellow-tinted eyewear",
+        "label": "黄-tinted eyewear",
         "text": "yellow-tinted_eyewear"
       },
       {
@@ -5726,7 +5726,7 @@ const CATEGORIES = [
         "text": "semi-rimless_eyewear"
       },
       {
-        "label": "teardrop-framed glasses",
+        "label": "teardrop-framed glお尻es",
         "text": "teardrop-framed_glasses"
       },
       {
@@ -5798,7 +5798,7 @@ const CATEGORIES = [
         "text": "finger_on_eyewear"
       },
       {
-        "label": "fogged glasses",
+        "label": "fogged glお尻es",
         "text": "fogged_glasses"
       },
       {
@@ -5822,15 +5822,15 @@ const CATEGORIES = [
         "text": "unworn_eyewear"
       },
       {
-        "label": "3d glasses",
+        "label": "3d glお尻es",
         "text": "3d_glasses"
       },
       {
-        "label": "aviator glasses",
+        "label": "aviator glお尻es",
         "text": "aviator_glasses"
       },
       {
-        "label": "coke-bottle glasses",
+        "label": "coke-bottle glお尻es",
         "text": "coke-bottle_glasses"
       },
       {
@@ -5838,7 +5838,7 @@ const CATEGORIES = [
         "text": "diving_mask"
       },
       {
-        "label": "novelty glasses",
+        "label": "novelty glお尻es",
         "text": "novelty_glasses"
       },
       {
@@ -5846,7 +5846,7 @@ const CATEGORIES = [
         "text": "aviator_goggles"
       },
       {
-        "label": "groucho glasses",
+        "label": "groucho glお尻es",
         "text": "groucho_glasses"
       },
       {
@@ -5854,11 +5854,11 @@ const CATEGORIES = [
         "text": "lorgnette"
       },
       {
-        "label": "opaque glasses",
+        "label": "opaque glお尻es",
         "text": "opaque_glasses"
       },
       {
-        "label": "opera glasses",
+        "label": "opera glお尻es",
         "text": "opera_glasses"
       },
       {
@@ -5866,7 +5866,7 @@ const CATEGORIES = [
         "text": "pince-nez"
       },
       {
-        "label": "safety glasses",
+        "label": "safety glお尻es",
         "text": "safety_glasses"
       },
       {
@@ -5878,11 +5878,11 @@ const CATEGORIES = [
         "text": "ski_goggles"
       },
       {
-        "label": "x-ray glasses",
+        "label": "x-ray glお尻es",
         "text": "x-ray_glasses"
       },
       {
-        "label": "aviator sunglasses",
+        "label": "aviator sunglお尻es",
         "text": "aviator_sunglasses"
       },
       {
@@ -5898,7 +5898,7 @@ const CATEGORIES = [
         "text": "simon_shades"
       },
       {
-        "label": "pixel sunglasses",
+        "label": "pixel sunglお尻es",
         "text": "pixel_sunglasses"
       }
     ]
@@ -5907,7 +5907,7 @@ const CATEGORIES = [
     "name": "ファッションスタイル",
     "tags": [
       {
-        "label": "ballet class clothes",
+        "label": "ballet clお尻 clothes",
         "text": "ballet_class_clothes"
       },
       {
@@ -6119,7 +6119,7 @@ const CATEGORIES = [
         "text": "accurate_lolita_coord"
       },
       {
-        "label": "classic lolita",
+        "label": "clお尻ic lolita",
         "text": "classic_lolita"
       },
       {
@@ -6267,7 +6267,7 @@ const CATEGORIES = [
         "text": "steampunk"
       },
       {
-        "label": "streetwear",
+        "label": "街中wear",
         "text": "streetwear"
       },
       {
@@ -6299,7 +6299,7 @@ const CATEGORIES = [
         "text": "georgian_era"
       },
       {
-        "label": "neo-classical clothes",
+        "label": "neo-clお尻ical clothes",
         "text": "neo-classical_clothes"
       },
       {
@@ -6376,15 +6376,15 @@ const CATEGORIES = [
         "text": "eyeliner"
       },
       {
-        "label": "eyeshadow",
+        "label": "目hadow",
         "text": "eyeshadow"
       },
       {
-        "label": "eyeshadow under eye",
+        "label": "目hadow under eye",
         "text": "eyeshadow_under_eye"
       },
       {
-        "label": "smokey eyeshadow",
+        "label": "smokey 目hadow",
         "text": "smokey_eyeshadow"
       },
       {
@@ -6408,11 +6408,11 @@ const CATEGORIES = [
         "text": "gyaru_makeup"
       },
       {
-        "label": "applying own makeup",
+        "label": "app寝ている own makeup",
         "text": "applying_own_makeup"
       },
       {
-        "label": "applying another's makeup",
+        "label": "app寝ている another's makeup",
         "text": "applying_another's_makeup"
       },
       {
@@ -6420,31 +6420,31 @@ const CATEGORIES = [
         "text": "lesbians_doing_makeup_(meme)"
       },
       {
-        "label": "applying lipstick",
+        "label": "app寝ている lipstick",
         "text": "applying_lipstick"
       },
       {
-        "label": "applying rouge",
+        "label": "app寝ている rouge",
         "text": "applying_rouge"
       },
       {
-        "label": "applying lipgloss",
+        "label": "app寝ている lipgloss",
         "text": "applying_lipgloss"
       },
       {
-        "label": "applying eyeliner",
+        "label": "app寝ている eyeliner",
         "text": "applying_eyeliner"
       },
       {
-        "label": "applying eyeshadow",
+        "label": "app寝ている 目hadow",
         "text": "applying_eyeshadow"
       },
       {
-        "label": "applying mascara",
+        "label": "app寝ている mascara",
         "text": "applying_mascara"
       },
       {
-        "label": "lipstick mark on hair",
+        "label": "lipstick mark on 髪",
         "text": "lipstick_mark_on_hair"
       },
       {
@@ -6452,7 +6452,7 @@ const CATEGORIES = [
         "text": "lipstick_mark_on_forehead"
       },
       {
-        "label": "lipstick mark on face",
+        "label": "lipstick mark on 顔",
         "text": "lipstick_mark_on_face"
       },
       {
@@ -6524,7 +6524,7 @@ const CATEGORIES = [
         "text": "lipstick_mark_on_anus"
       },
       {
-        "label": "lipstick mark on ass",
+        "label": "lipstick mark on お尻",
         "text": "lipstick_mark_on_ass"
       },
       {
@@ -6620,7 +6620,7 @@ const CATEGORIES = [
         "text": "vanity_table"
       },
       {
-        "label": "dressing room",
+        "label": "ドレスing room",
         "text": "dressing_room"
       },
       {
@@ -6632,103 +6632,103 @@ const CATEGORIES = [
         "text": "exploded_cosmetics"
       },
       {
-        "label": "red lips",
+        "label": "赤 lips",
         "text": "red_lips"
       },
       {
-        "label": "orange lips",
+        "label": "橙 lips",
         "text": "orange_lips"
       },
       {
-        "label": "yellow lips",
+        "label": "黄 lips",
         "text": "yellow_lips"
       },
       {
-        "label": "green lips",
+        "label": "緑 lips",
         "text": "green_lips"
       },
       {
-        "label": "aqua lips",
+        "label": "アクア lips",
         "text": "aqua_lips"
       },
       {
-        "label": "blue lips",
+        "label": "青 lips",
         "text": "blue_lips"
       },
       {
-        "label": "purple lips",
+        "label": "紫 lips",
         "text": "purple_lips"
       },
       {
-        "label": "pink lips",
+        "label": "ピンク lips",
         "text": "pink_lips"
       },
       {
-        "label": "white lips",
+        "label": "白 lips",
         "text": "white_lips"
       },
       {
-        "label": "grey lips",
+        "label": "灰 lips",
         "text": "grey_lips"
       },
       {
-        "label": "black lips",
+        "label": "黒 lips",
         "text": "black_lips"
       },
       {
-        "label": "multicolored lips",
+        "label": "multicolo赤 lips",
         "text": "multicolored_lips"
       },
       {
-        "label": "red eyeshadow",
+        "label": "赤い目hadow",
         "text": "red_eyeshadow"
       },
       {
-        "label": "orange eyeshadow",
+        "label": "橙 目hadow",
         "text": "orange_eyeshadow"
       },
       {
-        "label": "yellow eyeshadow",
+        "label": "黄 目hadow",
         "text": "yellow_eyeshadow"
       },
       {
-        "label": "green eyeshadow",
+        "label": "緑の目hadow",
         "text": "green_eyeshadow"
       },
       {
-        "label": "aqua eyeshadow",
+        "label": "アクア 目hadow",
         "text": "aqua_eyeshadow"
       },
       {
-        "label": "blue eyeshadow",
+        "label": "青い目hadow",
         "text": "blue_eyeshadow"
       },
       {
-        "label": "purple eyeshadow",
+        "label": "紫の目hadow",
         "text": "purple_eyeshadow"
       },
       {
-        "label": "pink eyeshadow",
+        "label": "ピンク 目hadow",
         "text": "pink_eyeshadow"
       },
       {
-        "label": "white eyeshadow",
+        "label": "白 目hadow",
         "text": "white_eyeshadow"
       },
       {
-        "label": "grey eyeshadow",
+        "label": "灰 目hadow",
         "text": "grey_eyeshadow"
       },
       {
-        "label": "black eyeshadow",
+        "label": "黒 目hadow",
         "text": "black_eyeshadow"
       },
       {
-        "label": "multicolored eyeshadow",
+        "label": "multicolo赤い目hadow",
         "text": "multicolored_eyeshadow"
       },
       {
-        "label": "colored eyelashes",
+        "label": "colo赤 eyelashes",
         "text": "colored_eyelashes"
       },
       {
@@ -6736,7 +6736,7 @@ const CATEGORIES = [
         "text": "lip_balm"
       },
       {
-        "label": "sticker on face",
+        "label": "sticker on 顔",
         "text": "sticker_on_face"
       },
       {
@@ -6748,7 +6748,7 @@ const CATEGORIES = [
         "text": "hikimayu"
       },
       {
-        "label": "hair rollers",
+        "label": "髪 rollers",
         "text": "hair_rollers"
       },
       {
@@ -6760,11 +6760,11 @@ const CATEGORIES = [
         "text": "toenail_polish"
       },
       {
-        "label": "facepaint",
+        "label": "顔paint",
         "text": "facepaint"
       },
       {
-        "label": "face jewel",
+        "label": "顔 jewel",
         "text": "face_jewel"
       },
       {
@@ -6830,7 +6830,7 @@ const CATEGORIES = [
         "text": "unbuttoned"
       },
       {
-        "label": "undressing",
+        "label": "unドレスing",
         "text": "undressing"
       },
       {
@@ -6846,15 +6846,15 @@ const CATEGORIES = [
         "text": "unzipping"
       },
       {
-        "label": "bikini bottom aside",
+        "label": "ビキニ bottom aside",
         "text": "bikini_bottom_aside"
       },
       {
-        "label": "bikini pull",
+        "label": "ビキニ pull",
         "text": "bikini_pull"
       },
       {
-        "label": "cape lift",
+        "label": "ケープ lift",
         "text": "cape_lift"
       },
       {
@@ -6862,15 +6862,15 @@ const CATEGORIES = [
         "text": "lifting_covers"
       },
       {
-        "label": "untied bikini bottom",
+        "label": "untied ビキニ bottom",
         "text": "untied_bikini_bottom"
       },
       {
-        "label": "untied bikini top",
+        "label": "untied ビキニ top",
         "text": "untied_bikini_top"
       },
       {
-        "label": "open bra",
+        "label": "open ブラ",
         "text": "open_bra"
       },
       {
@@ -6894,11 +6894,11 @@ const CATEGORIES = [
         "text": "strap_slip"
       },
       {
-        "label": "swimsuit aside",
+        "label": "水着 aside",
         "text": "swimsuit_aside"
       },
       {
-        "label": "one-piece swimsuit pull",
+        "label": "ワンピース水着 pull",
         "text": "one-piece_swimsuit_pull"
       },
       {
@@ -6918,7 +6918,7 @@ const CATEGORIES = [
         "text": "armpits"
       },
       {
-        "label": "bare arms",
+        "label": "bare 腕",
         "text": "bare_arms"
       },
       {
@@ -6954,7 +6954,7 @@ const CATEGORIES = [
         "text": "center_opening"
       },
       {
-        "label": "open coat",
+        "label": "open コート",
         "text": "open_coat"
       },
       {
@@ -6962,15 +6962,15 @@ const CATEGORIES = [
         "text": "open_collar"
       },
       {
-        "label": "dress pull",
+        "label": "ドレス pull",
         "text": "dress_pull"
       },
       {
-        "label": "open hoodie",
+        "label": "open パーカー",
         "text": "open_hoodie"
       },
       {
-        "label": "open jacket",
+        "label": "open ジャケット",
         "text": "open_jacket"
       },
       {
@@ -6994,7 +6994,7 @@ const CATEGORIES = [
         "text": "open_robe"
       },
       {
-        "label": "shirt aside",
+        "label": "シャツ aside",
         "text": "shirt_aside"
       },
       {
@@ -7002,27 +7002,27 @@ const CATEGORIES = [
         "text": "topless_male"
       },
       {
-        "label": "no shirt",
+        "label": "no シャツ",
         "text": "no_shirt"
       },
       {
-        "label": "open shirt",
+        "label": "open シャツ",
         "text": "open_shirt"
       },
       {
-        "label": "shirt lift",
+        "label": "シャツ lift",
         "text": "shirt_lift"
       },
       {
-        "label": "shirt pull",
+        "label": "シャツ pull",
         "text": "shirt_pull"
       },
       {
-        "label": "shirt slip",
+        "label": "シャツ slip",
         "text": "shirt_slip"
       },
       {
-        "label": "sweater lift",
+        "label": "セーター lift",
         "text": "sweater_lift"
       },
       {
@@ -7090,11 +7090,11 @@ const CATEGORIES = [
         "text": "barefoot"
       },
       {
-        "label": "bare legs",
+        "label": "bare 足",
         "text": "bare_legs"
       },
       {
-        "label": "dress lift",
+        "label": "ドレス lift",
         "text": "dress_lift"
       },
       {
@@ -7110,7 +7110,7 @@ const CATEGORIES = [
         "text": "side_slit"
       },
       {
-        "label": "no pants",
+        "label": "no パンツ",
         "text": "no_pants"
       },
       {
@@ -7126,7 +7126,7 @@ const CATEGORIES = [
         "text": "zettai_ryouiki"
       },
       {
-        "label": "ass cutout",
+        "label": "お尻 cutout",
         "text": "ass_cutout"
       },
       {
@@ -7150,7 +7150,7 @@ const CATEGORIES = [
         "text": "crotch_cutout"
       },
       {
-        "label": "dress aside",
+        "label": "ドレス aside",
         "text": "dress_aside"
       },
       {
@@ -7166,19 +7166,19 @@ const CATEGORIES = [
         "text": "kimono_lift"
       },
       {
-        "label": "no panties",
+        "label": "no パンティ",
         "text": "no_panties"
       },
       {
-        "label": "panties aside",
+        "label": "パンティ aside",
         "text": "panties_aside"
       },
       {
-        "label": "pants pull",
+        "label": "パンツ pull",
         "text": "pants_pull"
       },
       {
-        "label": "open pants",
+        "label": "open パンツ",
         "text": "open_pants"
       },
       {
@@ -7202,39 +7202,39 @@ const CATEGORIES = [
         "text": "pantyhose_pull"
       },
       {
-        "label": "shorts aside",
+        "label": "ショートパンツ aside",
         "text": "shorts_aside"
       },
       {
-        "label": "open shorts",
+        "label": "open ショートパンツ",
         "text": "open_shorts"
       },
       {
-        "label": "shorts pull",
+        "label": "ショートパンツ pull",
         "text": "shorts_pull"
       },
       {
-        "label": "skirt around one leg",
+        "label": "スカート around one leg",
         "text": "skirt_around_one_leg"
       },
       {
-        "label": "skirt around ankles",
+        "label": "スカート around ankles",
         "text": "skirt_around_ankles"
       },
       {
-        "label": "open skirt",
+        "label": "open スカート",
         "text": "open_skirt"
       },
       {
-        "label": "skirt pull",
+        "label": "スカート pull",
         "text": "skirt_pull"
       },
       {
-        "label": "skirt lift",
+        "label": "スカート lift",
         "text": "skirt_lift"
       },
       {
-        "label": "naked apron",
+        "label": "naked エプロン",
         "text": "naked_apron"
       },
       {
@@ -7242,11 +7242,11 @@ const CATEGORIES = [
         "text": "naked_bandages"
       },
       {
-        "label": "naked cape",
+        "label": "naked ケープ",
         "text": "naked_cape"
       },
       {
-        "label": "naked capelet",
+        "label": "naked ケープlet",
         "text": "naked_capelet"
       },
       {
@@ -7258,15 +7258,15 @@ const CATEGORIES = [
         "text": "naked_cloak"
       },
       {
-        "label": "naked coat",
+        "label": "naked コート",
         "text": "naked_coat"
       },
       {
-        "label": "naked hoodie",
+        "label": "naked パーカー",
         "text": "naked_hoodie"
       },
       {
-        "label": "naked jacket",
+        "label": "naked ジャケット",
         "text": "naked_jacket"
       },
       {
@@ -7274,7 +7274,7 @@ const CATEGORIES = [
         "text": "naked_overalls"
       },
       {
-        "label": "naked ribbon",
+        "label": "naked リボン",
         "text": "naked_ribbon"
       },
       {
@@ -7282,7 +7282,7 @@ const CATEGORIES = [
         "text": "naked_robe"
       },
       {
-        "label": "naked scarf",
+        "label": "naked スカーフ",
         "text": "naked_scarf"
       },
       {
@@ -7290,7 +7290,7 @@ const CATEGORIES = [
         "text": "naked_sheet"
       },
       {
-        "label": "naked shirt",
+        "label": "naked シャツ",
         "text": "naked_shirt"
       },
       {
@@ -7326,15 +7326,15 @@ const CATEGORIES = [
         "text": "collar_tug"
       },
       {
-        "label": "dress tug",
+        "label": "ドレス tug",
         "text": "dress_tug"
       },
       {
-        "label": "shirt tug",
+        "label": "シャツ tug",
         "text": "shirt_tug"
       },
       {
-        "label": "skirt tug",
+        "label": "スカート tug",
         "text": "skirt_tug"
       },
       {
@@ -7359,7 +7359,7 @@ const CATEGORIES = [
         "text": "groping"
       },
       {
-        "label": "hairjob",
+        "label": "髪job",
         "text": "hairjob"
       },
       {
@@ -7387,7 +7387,7 @@ const CATEGORIES = [
         "text": "cervical_penetration"
       },
       {
-        "label": "covered penetration",
+        "label": "cove赤 penetration",
         "text": "covered_penetration"
       },
       {
@@ -7499,11 +7499,11 @@ const CATEGORIES = [
         "text": "fucked_silly"
       },
       {
-        "label": "naughty face",
+        "label": "naughty 顔",
         "text": "naughty_face"
       },
       {
-        "label": "crossdressing",
+        "label": "crossドレスing",
         "text": "crossdressing"
       },
       {
@@ -7673,7 +7673,7 @@ const CATEGORIES = [
         "text": "69"
       },
       {
-        "label": "sex from behind",
+        "label": "sex 後ろから",
         "text": "sex_from_behind"
       },
       {
@@ -7701,7 +7701,7 @@ const CATEGORIES = [
         "text": "mounting"
       },
       {
-        "label": "standing missionary",
+        "label": "立っている missionary",
         "text": "standing_missionary"
       },
       {
@@ -7709,15 +7709,15 @@ const CATEGORIES = [
         "text": "belly_riding"
       },
       {
-        "label": "bound arms",
+        "label": "bound 腕",
         "text": "bound_arms"
       },
       {
-        "label": "bound breasts",
+        "label": "bound 胸",
         "text": "bound_breasts"
       },
       {
-        "label": "bound legs",
+        "label": "bound 足",
         "text": "bound_legs"
       },
       {
@@ -7749,11 +7749,11 @@ const CATEGORIES = [
         "text": "hogtie"
       },
       {
-        "label": "arms bound apart",
+        "label": "腕 bound apart",
         "text": "arms_bound_apart"
       },
       {
-        "label": "legs bound apart",
+        "label": "足 bound apart",
         "text": "legs_bound_apart"
       },
       {
@@ -7790,7 +7790,7 @@ const CATEGORIES = [
         "text": "adult_baby"
       },
       {
-        "label": "body writing",
+        "label": "体 writing",
         "text": "body_writing"
       },
       {
@@ -7942,7 +7942,7 @@ const CATEGORIES = [
         "text": "post_orgasm_torture"
       },
       {
-        "label": "predicament bondage",
+        "label": "p赤icament bondage",
         "text": "predicament_bondage"
       },
       {
@@ -7958,7 +7958,7 @@ const CATEGORIES = [
         "text": "anal_hook"
       },
       {
-        "label": "brazen bull",
+        "label": "ブラzen bull",
         "text": "brazen_bull"
       },
       {
@@ -8079,19 +8079,19 @@ const CATEGORIES = [
         "text": "holding_unworn_clothes"
       },
       {
-        "label": "holding coat",
+        "label": "holding コート",
         "text": "holding_coat"
       },
       {
-        "label": "holding shirt",
+        "label": "holding シャツ",
         "text": "holding_shirt"
       },
       {
-        "label": "holding shorts",
+        "label": "holding ショートパンツ",
         "text": "holding_shorts"
       },
       {
-        "label": "holding swimsuit",
+        "label": "holding 水着",
         "text": "holding_swimsuit"
       },
       {
@@ -8099,19 +8099,19 @@ const CATEGORIES = [
         "text": "holding_underwear"
       },
       {
-        "label": "holding unworn cape",
+        "label": "holding unworn ケープ",
         "text": "holding_unworn_cape"
       },
       {
-        "label": "holding unworn dress",
+        "label": "holding unworn ドレス",
         "text": "holding_unworn_dress"
       },
       {
-        "label": "holding unworn jacket",
+        "label": "holding unworn ジャケット",
         "text": "holding_unworn_jacket"
       },
       {
-        "label": "holding unworn skirt",
+        "label": "holding unworn スカート",
         "text": "holding_unworn_skirt"
       },
       {
@@ -8123,7 +8123,7 @@ const CATEGORIES = [
         "text": "holding_mask"
       },
       {
-        "label": "holding unworn hat",
+        "label": "holding unworn 帽子",
         "text": "holding_unworn_hat"
       },
       {
@@ -8131,19 +8131,19 @@ const CATEGORIES = [
         "text": "holding_unworn_helmet"
       },
       {
-        "label": "holding unworn necktie",
+        "label": "holding unworn ネクタイ",
         "text": "holding_unworn_necktie"
       },
       {
-        "label": "holding unworn scarf",
+        "label": "holding unworn スカーフ",
         "text": "holding_unworn_scarf"
       },
       {
-        "label": "holding hair ornament",
+        "label": "holding 髪 ornament",
         "text": "holding_hair_ornament"
       },
       {
-        "label": "holding hair tie",
+        "label": "holding 髪 tie",
         "text": "holding_hair_tie"
       },
       {
@@ -8199,7 +8199,7 @@ const CATEGORIES = [
         "text": "holding_another's_foot"
       },
       {
-        "label": "holding another's hair",
+        "label": "holding another's 髪",
         "text": "holding_another's_hair"
       },
       {
@@ -8219,7 +8219,7 @@ const CATEGORIES = [
         "text": "holding_another's_wrist"
       },
       {
-        "label": "holding hands",
+        "label": "holding 手",
         "text": "holding_hands"
       },
       {
@@ -8231,7 +8231,7 @@ const CATEGORIES = [
         "text": "holding_own_foot"
       },
       {
-        "label": "holding own hair",
+        "label": "holding own 髪",
         "text": "holding_own_hair"
       },
       {
@@ -8435,7 +8435,7 @@ const CATEGORIES = [
         "text": "holding_bouquet"
       },
       {
-        "label": "holding branch",
+        "label": "holding ブラnch",
         "text": "holding_branch"
       },
       {
@@ -8712,7 +8712,7 @@ const CATEGORIES = [
         "text": "wooden_door"
       },
       {
-        "label": "glass door",
+        "label": "glお尻 door",
         "text": "glass_door"
       },
       {
@@ -8776,7 +8776,7 @@ const CATEGORIES = [
         "text": "knocking"
       },
       {
-        "label": "holding glass door",
+        "label": "holding glお尻 door",
         "text": "holding_glass_door"
       },
       {
@@ -8817,7 +8817,7 @@ const CATEGORIES = [
         "text": "dildo"
       },
       {
-        "label": "prostate massager",
+        "label": "prostate mお尻ager",
         "text": "prostate_massager"
       },
       {
@@ -8841,7 +8841,7 @@ const CATEGORIES = [
         "text": "sounding"
       },
       {
-        "label": "vibrator",
+        "label": "viブラtor",
         "text": "vibrator"
       },
       {
@@ -8869,7 +8869,7 @@ const CATEGORIES = [
         "text": "chastity_belt"
       },
       {
-        "label": "chastity bra",
+        "label": "chastity ブラ",
         "text": "chastity_bra"
       },
       {
@@ -8962,7 +8962,7 @@ const CATEGORIES = [
         "text": "changing_room"
       },
       {
-        "label": "classroom",
+        "label": "教室",
         "text": "classroom"
       },
       {
@@ -8982,7 +8982,7 @@ const CATEGORIES = [
         "text": "dining_room"
       },
       {
-        "label": "dressing room",
+        "label": "ドレスing room",
         "text": "dressing_room"
       },
       {
@@ -9014,7 +9014,7 @@ const CATEGORIES = [
         "text": "laboratory"
       },
       {
-        "label": "library",
+        "label": "liブラry",
         "text": "library"
       },
       {
@@ -9094,7 +9094,7 @@ const CATEGORIES = [
         "text": "glacier"
       },
       {
-        "label": "grasslands",
+        "label": "grお尻lands",
         "text": "grasslands"
       },
       {
@@ -9318,7 +9318,7 @@ const CATEGORIES = [
         "text": "apartment"
       },
       {
-        "label": "aquarium",
+        "label": "アクアrium",
         "text": "aquarium"
       },
       {
@@ -9350,7 +9350,7 @@ const CATEGORIES = [
         "text": "bus_stop"
       },
       {
-        "label": "bowling alley",
+        "label": "bowling 路地",
         "text": "bowling_alley"
       },
       {
@@ -9390,7 +9390,7 @@ const CATEGORIES = [
         "text": "gazebo"
       },
       {
-        "label": "greenhouse",
+        "label": "緑house",
         "text": "greenhouse"
       },
       {
@@ -9414,7 +9414,7 @@ const CATEGORIES = [
         "text": "industrial"
       },
       {
-        "label": "library",
+        "label": "liブラry",
         "text": "library"
       },
       {
@@ -9474,7 +9474,7 @@ const CATEGORIES = [
         "text": "ruins"
       },
       {
-        "label": "school",
+        "label": "学校",
         "text": "school"
       },
       {
@@ -9558,11 +9558,11 @@ const CATEGORIES = [
         "text": "battlefield"
       },
       {
-        "label": "cityscape",
+        "label": "citysケープ",
         "text": "cityscape"
       },
       {
-        "label": "landscape",
+        "label": "landsケープ",
         "text": "landscape"
       },
       {
@@ -9591,7 +9591,7 @@ const CATEGORIES = [
         "text": "apologizing"
       },
       {
-        "label": "applying makeup",
+        "label": "app寝ている makeup",
         "text": "applying_makeup"
       },
       {
@@ -9759,7 +9759,7 @@ const CATEGORIES = [
         "text": "dreaming"
       },
       {
-        "label": "dressing",
+        "label": "ドレスing",
         "text": "dressing"
       },
       {
@@ -9811,7 +9811,7 @@ const CATEGORIES = [
         "text": "hitting_with_elbow"
       },
       {
-        "label": "drawing on another's face",
+        "label": "drawing on another's 顔",
         "text": "drawing_on_another's_face"
       },
       {
@@ -9867,7 +9867,7 @@ const CATEGORIES = [
         "text": "floating"
       },
       {
-        "label": "flying",
+        "label": "f寝ている",
         "text": "flying"
       },
       {
@@ -9899,15 +9899,15 @@ const CATEGORIES = [
         "text": "groping"
       },
       {
-        "label": "hairdressing",
+        "label": "髪ドレスing",
         "text": "hairdressing"
       },
       {
-        "label": "tucking hair",
+        "label": "tucking 髪",
         "text": "tucking_hair"
       },
       {
-        "label": "twirling hair",
+        "label": "twirling 髪",
         "text": "twirling_hair"
       },
       {
@@ -9919,7 +9919,7 @@ const CATEGORIES = [
         "text": "hanging"
       },
       {
-        "label": "hatching",
+        "label": "帽子ching",
         "text": "hatching"
       },
       {
@@ -10031,7 +10031,7 @@ const CATEGORIES = [
         "text": "opening"
       },
       {
-        "label": "pantsing",
+        "label": "パンツing",
         "text": "pantsing"
       },
       {
@@ -10083,7 +10083,7 @@ const CATEGORIES = [
         "text": "praying"
       },
       {
-        "label": "presenting own body",
+        "label": "presenting own 体",
         "text": "presenting_own_body"
       },
       {
@@ -10171,7 +10171,7 @@ const CATEGORIES = [
         "text": "searching"
       },
       {
-        "label": "shading eyes",
+        "label": "shading 目",
         "text": "shading_eyes"
       },
       {
@@ -10527,7 +10527,7 @@ const CATEGORIES = [
         "text": "cling"
       },
       {
-        "label": "crossdressing",
+        "label": "crossドレスing",
         "text": "crossdressing"
       },
       {
@@ -10547,7 +10547,7 @@ const CATEGORIES = [
         "text": "drowning"
       },
       {
-        "label": "face stretching",
+        "label": "顔 stretching",
         "text": "face_stretching"
       },
       {
@@ -10579,7 +10579,7 @@ const CATEGORIES = [
         "text": "frottage"
       },
       {
-        "label": "goldfish scooping",
+        "label": "金fish scooping",
         "text": "goldfish_scooping"
       },
       {
@@ -10619,7 +10619,7 @@ const CATEGORIES = [
         "text": "masturbation"
       },
       {
-        "label": "misunderstanding",
+        "label": "misunder立っている",
         "text": "misunderstanding"
       },
       {
