@@ -3,6 +3,7 @@ let selected = [];
 let currentClothing = null;
 let currentChipIndex = -1;
 let currentTab = 0;
+let renderedTabs = new Set(); // 遅延描画用
 
 // ===== 初期化 =====
 function init() {
@@ -10,7 +11,7 @@ function init() {
     selected = JSON.parse(localStorage.getItem("nai_selected") || "[]");
   } catch (e) {}
   renderTabs();
-  renderButtons();
+  renderButtons(); // 最初のタブだけ描画
   renderChips();
   document.getElementById("copyBtn").onclick = copyPrompt;
   document.getElementById("clearBtn").onclick = clearAll;
@@ -37,11 +38,12 @@ function renderTabs() {
   });
 }
 
-// ===== ボタン描画 =====
+// ===== ボタン描画（遅延） =====
 function renderButtons() {
   const box = document.getElementById("buttons");
   box.innerHTML = "";
   const tags = CATEGORIES[currentTab].tags;
+  // 一度に描画しすぎないよう、必要なら後で分割可能
   tags.forEach(tag => {
     const btn = document.createElement("button");
     btn.textContent = tag.label;
@@ -49,6 +51,7 @@ function renderButtons() {
     btn.onclick = () => onTagClick(tag);
     box.appendChild(btn);
   });
+  renderedTabs.add(currentTab);
 }
 
 // ===== タグクリック =====
@@ -110,7 +113,7 @@ function renderChips() {
   selected.forEach((s, i) => {
     const chip = document.createElement("span");
     chip.className = "chip";
-    chip.textContent = s.label;
+    chip.textContent = s.label; // 日本語ラベルを表示
     if (s.weight !== 1.0) {
       const w = document.createElement("span");
       w.className = "weight";

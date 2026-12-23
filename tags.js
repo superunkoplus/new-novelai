@@ -124,7 +124,7 @@ const CATEGORIES = [
         "text": "from_below"
       },
       {
-        "label": "looking at viewer",
+        "label": "見てる",
         "text": "looking_at_viewer"
       },
       {
@@ -250,11 +250,11 @@ const CATEGORIES = [
     "name": "人数・性別",
     "tags": [
       {
-        "label": "1girl",
+        "label": "一人の女の子",
         "text": "1girl"
       },
       {
-        "label": "2girls",
+        "label": "二人の女の子",
         "text": "2girls"
       },
       {
@@ -274,7 +274,7 @@ const CATEGORIES = [
         "text": "6+girls"
       },
       {
-        "label": "1boy",
+        "label": "一人の男の子",
         "text": "1boy"
       },
       {
@@ -306,7 +306,7 @@ const CATEGORIES = [
         "text": "multiple_boys"
       },
       {
-        "label": "solo",
+        "label": "ソロ",
         "text": "solo"
       },
       {
@@ -1028,11 +1028,11 @@ const CATEGORIES = [
         "text": "eyes"
       },
       {
-        "label": "blue eyes",
+        "label": "青い目",
         "text": "blue_eyes"
       },
       {
-        "label": "red eyes",
+        "label": "赤い目",
         "text": "red_eyes"
       },
       {
@@ -1100,7 +1100,7 @@ const CATEGORIES = [
         "text": "wide_eyes"
       },
       {
-        "label": "looking at viewer",
+        "label": "見てる",
         "text": "looking_at_viewer"
       },
       {
@@ -1175,11 +1175,11 @@ const CATEGORIES = [
         "text": "hair"
       },
       {
-        "label": "long hair",
+        "label": "長い髪",
         "text": "long_hair"
       },
       {
-        "label": "short hair",
+        "label": "短い髪",
         "text": "short_hair"
       },
       {
@@ -1256,7 +1256,7 @@ const CATEGORIES = [
     "name": "髪の色",
     "tags": [
       {
-        "label": "blonde hair",
+        "label": "金髪",
         "text": "blonde_hair"
       },
       {
@@ -1264,7 +1264,7 @@ const CATEGORIES = [
         "text": "brown_hair"
       },
       {
-        "label": "black hair",
+        "label": "黒髪",
         "text": "black_hair"
       },
       {
@@ -1665,7 +1665,7 @@ const CATEGORIES = [
     "name": "上にいる",
     "tags": [
       {
-        "label": "on bed",
+        "label": "ベッドの上",
         "text": "on_bed"
       },
       {
@@ -1734,15 +1734,15 @@ const CATEGORIES = [
     "name": "姿勢",
     "tags": [
       {
-        "label": "standing",
+        "label": "立っている",
         "text": "standing"
       },
       {
-        "label": "sitting",
+        "label": "座っている",
         "text": "sitting"
       },
       {
-        "label": "lying",
+        "label": "寝ている",
         "text": "lying"
       },
       {
@@ -1917,7 +1917,7 @@ const CATEGORIES = [
         "text": "tanlines"
       },
       {
-        "label": "blush",
+        "label": "照れ",
         "text": "blush"
       },
       {
@@ -2042,7 +2042,7 @@ const CATEGORIES = [
         "text": "kanzashi"
       },
       {
-        "label": "hat",
+        "label": "帽子",
         "base": "hat",
         "clothing": true
       },
@@ -2294,7 +2294,7 @@ const CATEGORIES = [
         "text": "finger_cots"
       },
       {
-        "label": "gloves",
+        "label": "手袋",
         "base": "gloves",
         "clothing": true
       },
@@ -2808,7 +2808,7 @@ const CATEGORIES = [
         "text": "hairband"
       },
       {
-        "label": "hat",
+        "label": "帽子",
         "base": "hat",
         "clothing": true
       },
@@ -2877,7 +2877,7 @@ const CATEGORIES = [
         "text": "deel"
       },
       {
-        "label": "dress",
+        "label": "ドレス",
         "base": "dress",
         "clothing": true
       },
@@ -2925,7 +2925,7 @@ const CATEGORIES = [
         "text": "scapular"
       },
       {
-        "label": "shirt",
+        "label": "シャツ",
         "base": "shirt",
         "clothing": true
       },
@@ -3008,7 +3008,7 @@ const CATEGORIES = [
         "clothing": true
       },
       {
-        "label": "skirt",
+        "label": "スカート",
         "base": "skirt",
         "clothing": true
       },
@@ -3035,12 +3035,12 @@ const CATEGORIES = [
         "text": "pantyhose"
       },
       {
-        "label": "socks",
+        "label": "ソックス",
         "base": "socks",
         "clothing": true
       },
       {
-        "label": "thighhighs",
+        "label": "サイハイソックス",
         "base": "thighhighs",
         "clothing": true
       },
@@ -3269,7 +3269,7 @@ const CATEGORIES = [
         "clothing": true
       },
       {
-        "label": "swimsuit",
+        "label": "水着",
         "base": "swimsuit",
         "clothing": true
       },
@@ -4453,7 +4453,7 @@ const CATEGORIES = [
     "name": "足の装具",
     "tags": [
       {
-        "label": "socks",
+        "label": "ソックス",
         "base": "socks",
         "clothing": true
       },
@@ -4467,7 +4467,7 @@ const CATEGORIES = [
         "text": "over-kneehighs"
       },
       {
-        "label": "thighhighs",
+        "label": "サイハイソックス",
         "base": "thighhighs",
         "clothing": true
       },
@@ -5383,7 +5383,7 @@ const CATEGORIES = [
     "name": "水着",
     "tags": [
       {
-        "label": "bikini",
+        "label": "ビキニ",
         "base": "bikini",
         "clothing": true
       },
@@ -8946,7 +8946,7 @@ const CATEGORIES = [
         "text": "bathroom"
       },
       {
-        "label": "bedroom",
+        "label": "寝室",
         "text": "bedroom"
       },
       {
@@ -9999,7 +9999,7 @@ const CATEGORIES = [
         "text": "looking"
       },
       {
-        "label": "lying",
+        "label": "寝ている",
         "text": "lying"
       },
       {
@@ -10207,7 +10207,7 @@ const CATEGORIES = [
         "text": "sinking"
       },
       {
-        "label": "sitting",
+        "label": "座っている",
         "text": "sitting"
       },
       {
@@ -10295,7 +10295,7 @@ const CATEGORIES = [
         "text": "stacking"
       },
       {
-        "label": "standing",
+        "label": "立っている",
         "text": "standing"
       },
       {
