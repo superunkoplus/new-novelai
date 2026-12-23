@@ -3,7 +3,7 @@ let selected = [];
 let currentClothing = null;
 let currentChipIndex = -1;
 let currentTab = 0;
-let renderedTabs = new Set(); // 遅延描画用
+const loadedCategories = {}; // 読み込み済みカテゴリデータ
 
 // ===== 初期化 =====
 function init() {
@@ -11,7 +11,7 @@ function init() {
     selected = JSON.parse(localStorage.getItem("nai_selected") || "[]");
   } catch (e) {}
   renderTabs();
-  renderButtons(); // 最初のタブだけ描画
+  loadAndRenderCategory(0);
   renderChips();
   document.getElementById("copyBtn").onclick = copyPrompt;
   document.getElementById("clearBtn").onclick = clearAll;
@@ -24,26 +24,50 @@ function init() {
 function renderTabs() {
   const box = document.getElementById("tabs");
   box.innerHTML = "";
-  CATEGORIES.forEach((cat, i) => {
+  CATEGORY_NAMES.forEach((cat, i) => {
     const btn = document.createElement("button");
     btn.textContent = cat.name;
     if (i === currentTab) btn.classList.add("active");
     btn.onclick = () => {
       currentTab = i;
       renderTabs();
-      renderButtons();
+      loadAndRenderCategory(i);
       window.scrollTo(0, 0);
     };
     box.appendChild(btn);
   });
 }
 
-// ===== ボタン描画（遅延） =====
-function renderButtons() {
+// ===== カテゴリを動的読み込み =====
+function loadAndRenderCategory(index) {
+  if (loadedCategories[index]) {
+    renderButtons(loadedCategories[index]);
+    return;
+  }
+  const box = document.getElementById("buttons");
+  box.innerHTML = '<span class="hint">読み込み中...</span>';
+
+  const script = document.createElement("script");
+  script.src = CATEGORY_FILES[index];
+  script.onload = () => {
+    const tags = window.CAT_DATA && window.CAT_DATA[index];
+    if (tags) {
+      loadedCategories[index] = tags;
+      renderButtons(tags);
+    } else {
+      box.innerHTML = '<span class="hint">読み込み失敗</span>';
+    }
+  };
+  script.onerror = () => {
+    box.innerHTML = '<span class="hint">読み込み失敗</span>';
+  };
+  document.head.appendChild(script);
+}
+
+// ===== ボタン描画 =====
+function renderButtons(tags) {
   const box = document.getElementById("buttons");
   box.innerHTML = "";
-  const tags = CATEGORIES[currentTab].tags;
-  // 一度に描画しすぎないよう、必要なら後で分割可能
   tags.forEach(tag => {
     const btn = document.createElement("button");
     btn.textContent = tag.label;
@@ -51,7 +75,6 @@ function renderButtons() {
     btn.onclick = () => onTagClick(tag);
     box.appendChild(btn);
   });
-  renderedTabs.add(currentTab);
 }
 
 // ===== タグクリック =====
@@ -113,7 +136,7 @@ function renderChips() {
   selected.forEach((s, i) => {
     const chip = document.createElement("span");
     chip.className = "chip";
-    chip.textContent = s.label; // 日本語ラベルを表示
+    chip.textContent = s.label;
     if (s.weight !== 1.0) {
       const w = document.createElement("span");
       w.className = "weight";

@@ -1,0 +1,2 @@
+window.CAT_DATA = window.CAT_DATA || {};
+window.CAT_DATA[13] = [{"label": "目brows", "text": "eyebrows"}, {"label": "thick 目brows", "text": "thick_eyebrows"}, {"label": "thin 目brows", "text": "thin_eyebrows"}, {"label": "arched 目brows", "text": "arched_eyebrows"}, {"label": "straight 目brows", "text": "straight_eyebrows"}, {"label": "furrowed brow", "text": "furrowed_brow"}, {"label": "raised 目brows", "text": "raised_eyebrows"}, {"label": "hikimayu", "text": "hikimayu"}];
