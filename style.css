@@ -87,6 +87,31 @@ h1 {
   gap: 8px;
 }
 
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #444;
+}
+
+.tabs button {
+  background: #2a2a2a;
+  color: #ccc;
+  border: 1px solid #555;
+  border-radius: 6px;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.tabs button.active {
+  background: #2d5a8c;
+  color: white;
+  border-color: #4a7ab8;
+}
+
 .buttons button {
   background: #2a2a2a;
   color: #eee;

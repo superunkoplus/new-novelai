@@ -2,12 +2,14 @@
 let selected = [];
 let currentClothing = null;
 let currentChipIndex = -1;
+let currentTab = 0;
 
 // ===== 初期化 =====
 function init() {
   try {
     selected = JSON.parse(localStorage.getItem("nai_selected") || "[]");
   } catch (e) {}
+  renderTabs();
   renderButtons();
   renderChips();
   document.getElementById("copyBtn").onclick = copyPrompt;
@@ -17,11 +19,30 @@ function init() {
   document.getElementById("weightCancel").onclick = closeWeightModal;
 }
 
+// ===== タブ =====
+function renderTabs() {
+  const box = document.getElementById("tabs");
+  box.innerHTML = "";
+  CATEGORIES.forEach((cat, i) => {
+    const btn = document.createElement("button");
+    btn.textContent = cat.name;
+    if (i === currentTab) btn.classList.add("active");
+    btn.onclick = () => {
+      currentTab = i;
+      renderTabs();
+      renderButtons();
+      window.scrollTo(0, 0);
+    };
+    box.appendChild(btn);
+  });
+}
+
 // ===== ボタン描画 =====
 function renderButtons() {
   const box = document.getElementById("buttons");
   box.innerHTML = "";
-  TAGS.forEach(tag => {
+  const tags = CATEGORIES[currentTab].tags;
+  tags.forEach(tag => {
     const btn = document.createElement("button");
     btn.textContent = tag.label;
     if (tag.clothing) btn.classList.add("clothing");
@@ -40,7 +61,6 @@ function onTagClick(tag) {
 }
 
 function addTag(text, label, weight = 1.0) {
-  // 同じタグが既にあれば削除（トグル）
   const idx = selected.findIndex(s => s.text === text);
   if (idx >= 0) {
     selected.splice(idx, 1);
@@ -98,7 +118,6 @@ function renderChips() {
       chip.appendChild(w);
     }
     chip.onclick = () => openWeightModal(i);
-    // 右クリックで削除
     chip.oncontextmenu = (e) => {
       e.preventDefault();
       selected.splice(i, 1);
@@ -166,5 +185,4 @@ function save() {
   } catch (e) {}
 }
 
-// 起動
 init();
