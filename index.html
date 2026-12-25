@@ -4,29 +4,31 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NovelAI プロンプトツール</title>
-<link rel="stylesheet" href="style.css?v=20261226a">
+<link rel="stylesheet" href="style.css?v=20261226b">
 </head>
 <body>
 <header id="top">
-  <div id="chips"></div>
-  <div class="actions">
-    <button id="copy" type="button">コピー</button>
-    <button id="clear" type="button">全消去</button>
+  <div class="topbar">
+    <div class="title">NovelAI プロンプト</div>
+    <div class="actions">
+      <button id="copy" type="button">コピー</button>
+      <button id="clear" type="button">全消去</button>
+    </div>
   </div>
+  <div id="chips" aria-label="選択中のプロンプト"></div>
   <details id="previewWrap">
     <summary>プロンプトプレビュー</summary>
     <textarea id="preview" readonly rows="3" placeholder="選択したタグがここに表示されます"></textarea>
   </details>
   <div class="searchrow">
     <input id="search" type="search" placeholder="タグを検索（日本語 / 英語）" autocomplete="off">
-    <button id="searchClear" type="button" hidden>×</button>
+    <button id="searchClear" type="button" hidden aria-label="検索を消す">×</button>
   </div>
-  <nav id="tabs"></nav>
+  <nav id="tabs" aria-label="カテゴリ"></nav>
 </header>
 <main id="content"></main>
-<div id="toast" hidden><span id="toastText"></span><button id="toastUndo" type="button">元に戻す</button></div>
-<div id="overlay" hidden><div id="panel"></div></div>
-<script src="data/manifest.js?v=20261226a"></script>
-<script src="app.js?v=20261226a"></script>
+<div id="overlay" hidden><div id="panel" role="dialog" aria-modal="true"></div></div>
+<script src="data/manifest.js?v=20261226b"></script>
+<script src="app.js?v=20261226b"></script>
 </body>
 </html>

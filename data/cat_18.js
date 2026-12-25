@@ -1,12 +1,7 @@
-// 肌の色（7件）
-// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@group","ラベル",[["eng","ラベル"],...]] / ["@number","girls","girl","ラベル","女性"]
+// お尻（10件／トップレベル2件）
+// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@tree","ラベル",[子要素...]] / ["@number","girls","girl","ラベル","女性"]
 window.NAI_CAT = window.NAI_CAT || {};
 window.NAI_CAT[18] = [
-  ["@group","肌の色",[["pale_skin","青白い肌"],["fair_skin","色白"],["tan","日焼け肌"],["dark_skin","褐色肌"],["very_dark_skin","濃い褐色肌"]],"exclusive"],
-  ["tanlines","日焼け跡"],
-  ["blush","赤面"],
-  ["sweat","汗"],
-  ["wet","濡れ"],
-  ["shiny_skin","ツヤ肌"],
-  ["oiled_skin","オイルを塗った肌"]
+  ["@tree", "お尻の見え方", [["ass_focus", "お尻が主役"], ["ass_visible_through_thighs", "太ももの間から見えるお尻"], ["ass_cutout", "お尻あき"], ["heart-shaped_ass", "ハート形のお尻"], ["plump_ass", "むっちりしたお尻"], ["flat_ass", "平たいお尻"]]],
+  ["@tree", "お尻への行為", [["ass_support", "お尻を支える"], ["ass_grab", "お尻をつかむ"], ["ass_smother", "お尻を顔に押し付ける"], ["spread_ass", "お尻を広げる"]]]
 ];

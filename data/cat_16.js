@@ -1,6 +1,7 @@
-// 髪の色（1件）
-// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@group","ラベル",[["eng","ラベル"],...]] / ["@number","girls","girl","ラベル","女性"]
+// 肌の色・状態（11件／トップレベル2件）
+// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@tree","ラベル",[子要素...]] / ["@number","girls","girl","ラベル","女性"]
 window.NAI_CAT = window.NAI_CAT || {};
 window.NAI_CAT[16] = [
-  ["@group","髪の色",[["black_hair","黒髪"],["white_hair","白髪"],["red_hair","赤髪"],["blue_hair","青髪"],["green_hair","緑髪"],["yellow_hair","黄髪"],["pink_hair","ピンク髪"],["purple_hair","紫髪"],["orange_hair","オレンジ髪"],["brown_hair","茶髪"],["grey_hair","灰髪"],["aqua_hair","水色髪"],["blonde_hair","金髪"],["multicolored_hair","多色の髪"],["gradient_hair","グラデーション髪"],["streaked_hair","メッシュ入りの髪"]],"exclusive"]
+  ["@tree", "肌の色", [["pale_skin", "青白い肌"], ["fair_skin", "色白"], ["tan", "日焼けした肌"], ["dark_skin", "褐色肌"], ["very_dark_skin", "濃い褐色肌"]], "exclusive"],
+  ["@tree", "肌の状態", [["tanlines", "日焼け跡"], ["blush", "頬を赤らめる"], ["sweat", "汗"], ["wet", "濡れた体"], ["shiny_skin", "ツヤ肌"], ["oiled_skin", "オイルを塗った肌"]]]
 ];

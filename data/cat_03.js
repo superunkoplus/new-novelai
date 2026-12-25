@@ -1,25 +1,8 @@
-// 色調（20件）
-// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@group","ラベル",[["eng","ラベル"],...]] / ["@number","girls","girl","ラベル","女性"]
+// 画風（19件／トップレベル3件）
+// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@tree","ラベル",[子要素...]] / ["@number","girls","girl","ラベル","女性"]
 window.NAI_CAT = window.NAI_CAT || {};
 window.NAI_CAT[3] = [
-  ["monochrome","モノクロ"],
-  ["grayscale","グレースケール"],
-  ["sepia","セピア"],
-  ["pastel_colors","パステルカラー"],
-  ["vibrant_colors","鮮やかな色"],
-  ["muted_colors","くすんだ色"],
-  ["high_contrast","高コントラスト"],
-  ["low_contrast","低コントラスト"],
-  ["color_coordination","色の統一感"],
-  ["complementary_colors","補色"],
-  ["analogous_colors","類似色"],
-  ["triadic_colors","トライアド配色（3色）"],
-  ["warm_colors","暖色"],
-  ["cool_colors","寒色"],
-  ["primary_colors","原色"],
-  ["secondary_colors","二次色"],
-  ["rainbow","虹色"],
-  ["gradient","グラデーション"],
-  ["duotone","2色調"],
-  ["tritone","3色調"]
+  ["@tree", "表現スタイル", [["anime_style", "アニメ風"], ["manga_style", "漫画風"], ["western_style", "欧米風"], ["semi-realistic", "半リアル調"], ["realistic", "リアル調"], ["chibi", "ちびキャラ"], ["super_deformed", "SDキャラ"], ["2d", "2D"], ["3d", "3D"]]],
+  ["@tree", "描き方・塗り", [["sketch", "スケッチ"], ["lineart", "線画"], ["flat_color", "ベタ塗り"], ["cel_shading", "アニメ塗り"], ["soft_shading", "柔らかい陰影"], ["painterly", "絵画風"]]],
+  ["@tree", "画材", [["watercolor", "水彩"], ["oil_painting", "油彩"], ["digital_art", "デジタルアート"], ["traditional_media", "アナログ画材"]]]
 ];

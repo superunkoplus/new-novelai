@@ -1,24 +1,8 @@
-// 画風（19件）
-// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@group","ラベル",[["eng","ラベル"],...]] / ["@number","girls","girl","ラベル","女性"]
+// 文字・テキスト（17件／トップレベル3件）
+// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@tree","ラベル",[子要素...]] / ["@number","girls","girl","ラベル","女性"]
 window.NAI_CAT = window.NAI_CAT || {};
 window.NAI_CAT[6] = [
-  ["anime_style","アニメ風"],
-  ["manga_style","漫画風"],
-  ["western_style","欧米風"],
-  ["semi-realistic","半リアル調"],
-  ["realistic","リアル調"],
-  ["chibi","ちびキャラ"],
-  ["super_deformed","SDキャラ"],
-  ["sketch","スケッチ"],
-  ["lineart","線画"],
-  ["flat_color","ベタ塗り"],
-  ["cel_shading","アニメ塗り"],
-  ["soft_shading","柔らかい陰影"],
-  ["painterly","絵画風"],
-  ["watercolor","水彩"],
-  ["oil_painting","油彩"],
-  ["digital_art","デジタルアート"],
-  ["traditional_media","アナログ画材"],
-  ["3d","3D"],
-  ["2d","2D"]
+  ["@tree", "吹き出し", [["speech_bubble", "吹き出し"], ["thought_bubble", "心の声の吹き出し"]]],
+  ["@tree", "文字の言語", [["text", "文字"], ["japanese_text", "日本語の文字"], ["english_text", "英語の文字"], ["chinese_text", "中国語の文字"], ["korean_text", "韓国語の文字"], ["translated", "翻訳済み"], ["untranslated", "未翻訳"]]],
+  ["@tree", "署名・情報", [["signature", "サイン"], ["watermark", "透かし"], ["copyright_name", "作品名"], ["artist_name", "作者名"], ["character_name", "キャラクター名"], ["title", "タイトル"], ["subtitle", "サブタイトル"], ["caption", "キャプション"]]]
 ];

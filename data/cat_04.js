@@ -1,20 +1,8 @@
-// 焦点（15件）
-// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@group","ラベル",[["eng","ラベル"],...]] / ["@number","girls","girl","ラベル","女性"]
+// 色調（20件／トップレベル3件）
+// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@tree","ラベル",[子要素...]] / ["@number","girls","girl","ラベル","女性"]
 window.NAI_CAT = window.NAI_CAT || {};
 window.NAI_CAT[4] = [
-  ["focus_on_face","顔に焦点"],
-  ["focus_on_eyes","目に焦点"],
-  ["focus_on_hair","髪に焦点"],
-  ["focus_on_breasts","胸に焦点"],
-  ["focus_on_ass","お尻に焦点"],
-  ["focus_on_crotch","股間に焦点"],
-  ["focus_on_legs","脚に焦点"],
-  ["focus_on_feet","足先に焦点"],
-  ["focus_on_hands","手に焦点"],
-  ["focus_on_weapon","武器に焦点"],
-  ["focus_on_background","背景に焦点"],
-  ["shallow_focus","浅いピント"],
-  ["deep_focus","全体にピント"],
-  ["bokeh","玉ボケ"],
-  ["depth_of_field","被写界深度（背景ボケ）"]
+  ["@tree", "色の有無・色調", [["monochrome", "モノクロ"], ["grayscale", "グレースケール"], ["sepia", "セピア"], ["duotone", "2色調"], ["tritone", "3色調"]]],
+  ["@tree", "配色", [["pastel_colors", "パステルカラー"], ["vibrant_colors", "鮮やかな色"], ["muted_colors", "くすんだ色"], ["color_coordination", "色の統一感"], ["complementary_colors", "補色"], ["analogous_colors", "類似色"], ["triadic_colors", "トライアド配色（3色）"], ["warm_colors", "暖色"], ["cool_colors", "寒色"], ["primary_colors", "原色"], ["secondary_colors", "二次色"], ["rainbow", "虹色"], ["gradient", "グラデーション"]]],
+  ["@tree", "コントラスト", [["high_contrast", "高コントラスト"], ["low_contrast", "低コントラスト"]]]
 ];

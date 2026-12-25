@@ -1,28 +1,7 @@
-// 検閲（23件）
-// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@group","ラベル",[["eng","ラベル"],...]] / ["@number","girls","girl","ラベル","女性"]
+// 焦点（15件／トップレベル2件）
+// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@tree","ラベル",[子要素...]] / ["@number","girls","girl","ラベル","女性"]
 window.NAI_CAT = window.NAI_CAT || {};
 window.NAI_CAT[2] = [
-  ["bar_censor","黒線修正"],
-  ["mosaic_censor","モザイク修正"],
-  ["pixel_censor","ピクセル修正"],
-  ["scribble_censor","塗りつぶし修正"],
-  ["heart_censor","ハートで隠す"],
-  ["flower_censor","花で隠す"],
-  ["star_censor","星で隠す"],
-  ["light_censor","光で隠す"],
-  ["steam_censor","湯気で隠す"],
-  ["fog_censor","霧で隠す"],
-  ["object_censor","物で隠す"],
-  ["hair_censor","髪で隠す"],
-  ["clothing_censor","服で隠す"],
-  ["hand_censor","手で隠す"],
-  ["arm_censor","腕で隠す"],
-  ["leg_censor","脚で隠す"],
-  ["tail_censor","尻尾で隠す"],
-  ["speech_bubble_censor","吹き出しで隠す"],
-  ["text_censor","文字で隠す"],
-  ["sticker_censor","ステッカーで隠す"],
-  ["black_censor","黒塗り修正"],
-  ["white_censor","白塗り修正"],
-  ["transparent_censor","透過修正"]
+  ["@tree", "焦点の場所", [["focus_on_face", "顔に焦点"], ["focus_on_eyes", "目に焦点"], ["focus_on_hair", "髪に焦点"], ["focus_on_breasts", "胸に焦点"], ["focus_on_ass", "お尻に焦点"], ["focus_on_crotch", "股間に焦点"], ["focus_on_legs", "脚に焦点"], ["focus_on_feet", "足先に焦点"], ["focus_on_hands", "手に焦点"], ["focus_on_weapon", "武器に焦点"], ["focus_on_background", "背景に焦点"]]],
+  ["@tree", "ピント・ボケ", [["shallow_focus", "浅いピント"], ["deep_focus", "全体にピント"], ["bokeh", "玉ボケ"], ["depth_of_field", "被写界深度（背景ボケ）"]]]
 ];

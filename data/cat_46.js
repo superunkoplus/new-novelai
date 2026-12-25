@@ -1,17 +1,7 @@
-// 疑似性行為（12件）
-// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@group","ラベル",[["eng","ラベル"],...]] / ["@number","girls","girl","ラベル","女性"]
+// 体位（11件／トップレベル2件）
+// 形式: ["eng_tag","日本語ラベル"] / ["@clothing","base","ラベル"] / ["@tree","ラベル",[子要素...]] / ["@number","girls","girl","ラベル","女性"]
 window.NAI_CAT = window.NAI_CAT || {};
 window.NAI_CAT[46] = [
-  ["simulated_armpit_sex","脇を使う行為のまね"],
-  ["simulated_bukkake","ぶっかけに見える演出"],
-  ["simulated_cunnilingus","クンニのまね"],
-  ["simulated_facial","顔射に見える演出"],
-  ["simulated_fellatio","フェラのまね"],
-  ["simulated_fingering","指で愛撫するまね"],
-  ["simulated_footjob","足コキのまね"],
-  ["simulated_handjob","手コキのまね"],
-  ["simulated_masturbation","自慰のまね"],
-  ["simulated_paizuri","パイズリのまね"],
-  ["simulated_testicle_stimulation","睾丸を刺激するまね"],
-  ["simulated_thigh_sex","素股のまね"]
+  ["@tree", "主な体位", [["missionary", "正常位"], ["sex_from_behind", "後背位"], ["girl_on_top", "騎乗位（女性が上）"], ["69", "シックスナイン"], ["spooning", "横向きで後ろから抱く体位"]], "exclusive"],
+  ["@tree", "その他の体位", [["boy_on_top", "男性が上"], ["spitroast", "前後から2人で挟む体位"], ["piledriver_(sex)", "まんぐり返しの体位"], ["mounting", "覆いかぶさる体位"], ["standing_missionary", "立ったまま向かい合う体位"], ["belly_riding", "お腹にまたがる"]]]
 ];
