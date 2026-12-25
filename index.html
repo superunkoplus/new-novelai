@@ -2,56 +2,31 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NovelAI プロンプトツール</title>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="style.css?v=20261226a">
 </head>
 <body>
-<header>
-  <h1>NovelAI Prompt</h1>
-  <div class="header-btns">
-    <button id="copyBtn">コピー</button>
-    <button id="clearBtn">全消去</button>
+<header id="top">
+  <div id="chips"></div>
+  <div class="actions">
+    <button id="copy" type="button">コピー</button>
+    <button id="clear" type="button">全消去</button>
   </div>
+  <details id="previewWrap">
+    <summary>プロンプトプレビュー</summary>
+    <textarea id="preview" readonly rows="3" placeholder="選択したタグがここに表示されます"></textarea>
+  </details>
+  <div class="searchrow">
+    <input id="search" type="search" placeholder="タグを検索（日本語 / 英語）" autocomplete="off">
+    <button id="searchClear" type="button" hidden>×</button>
+  </div>
+  <nav id="tabs"></nav>
 </header>
-<div id="chipArea" class="chip-area"></div>
-<div id="tabs" class="tabs"></div>
-<div id="buttons" class="buttons"></div>
-
-<!-- Selection Modal -->
-<div id="modal" class="modal hidden">
-  <div class="modal-content">
-    <h2 id="modalTitle"></h2>
-    <div id="modalOptions" class="modal-options"></div>
-    <button id="modalClose" class="btn-secondary">閉じる</button>
-  </div>
-</div>
-
-<!-- Weight Modal -->
-<div id="weightModal" class="modal hidden">
-  <div class="modal-content">
-    <h2>重み設定</h2>
-    <input type="number" id="weightInput" step="0.1" min="0.1" max="5" value="1">
-    <div class="modal-actions">
-      <button id="weightSave" class="btn-primary">保存</button>
-      <button id="weightCancel" class="btn-secondary">キャンセル</button>
-    </div>
-  </div>
-</div>
-
-<!-- Number Modal -->
-<div id="numberModal" class="modal hidden">
-  <div class="modal-content">
-    <h2 id="numberTitle">人数を入力</h2>
-    <input type="number" id="numberInput" min="1" max="20" value="1">
-    <div class="modal-actions">
-      <button id="numberConfirm" class="btn-primary">決定</button>
-      <button id="numberCancel" class="btn-secondary">キャンセル</button>
-    </div>
-  </div>
-</div>
-
-<script src="tags.js"></script>
-<script src="app.js"></script>
+<main id="content"></main>
+<div id="toast" hidden><span id="toastText"></span><button id="toastUndo" type="button">元に戻す</button></div>
+<div id="overlay" hidden><div id="panel"></div></div>
+<script src="data/manifest.js?v=20261226a"></script>
+<script src="app.js?v=20261226a"></script>
 </body>
 </html>
