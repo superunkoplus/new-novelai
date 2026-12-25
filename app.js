@@ -1,188 +1,166 @@
-// ===== 状態 =====
-let selected = [];
-let currentClothing = null;
-let currentChipIndex = -1;
-let currentTab = 0;
+const TAG_DATA = window.TAG_DATA || {};
+const categories = Object.keys(TAG_DATA);
+let currentCat = categories[0] || '';
+let chips = JSON.parse(localStorage.getItem('naiChips') || '[]');
+let currentWeightChip = null;
 
-// ===== 初期化 =====
-function init() {
-  try {
-    selected = JSON.parse(localStorage.getItem("nai_selected") || "[]");
-  } catch (e) {}
-  renderTabs();
-  renderButtons();
+const chipArea = document.getElementById('chipArea');
+const tabsEl = document.getElementById('tabs');
+const buttonsEl = document.getElementById('buttons');
+const modal = document.getElementById('modal');
+const modalTitle = document.getElementById('modalTitle');
+const modalOptions = document.getElementById('modalOptions');
+const weightModal = document.getElementById('weightModal');
+const weightInput = document.getElementById('weightInput');
+
+const COLORS = [
+  ["black","黒"],["white","白"],["red","赤"],["blue","青"],["green","緑"],
+  ["yellow","黄"],["pink","ピンク"],["purple","紫"],["orange","オレンジ"],
+  ["brown","茶"],["grey","灰"],["aqua","水色"]
+];
+
+function saveChips() {
+  localStorage.setItem('naiChips', JSON.stringify(chips));
   renderChips();
-  document.getElementById("copyBtn").onclick = copyPrompt;
-  document.getElementById("clearBtn").onclick = clearAll;
-  document.getElementById("colorCancel").onclick = closeColorModal;
-  document.getElementById("weightOk").onclick = applyWeight;
-  document.getElementById("weightCancel").onclick = closeWeightModal;
 }
 
-// ===== タブ =====
+function renderChips() {
+  chipArea.innerHTML = '';
+  chips.forEach((chip, idx) => {
+    const el = document.createElement('div');
+    el.className = 'chip';
+    const weightStr = chip.weight && chip.weight !== 1 ? chip.weight + '::' : '';
+    el.innerHTML = `${chip.label}${weightStr ? ' (' + chip.weight + ')' : ''} <button class="del" data-idx="${idx}">×</button>`;
+    el.querySelector('.del').onclick = () => {
+      chips.splice(idx, 1);
+      saveChips();
+    };
+    el.onclick = (e) => {
+      if (e.target.classList.contains('del')) return;
+      currentWeightChip = idx;
+      weightInput.value = chip.weight || 1;
+      weightModal.classList.remove('hidden');
+    };
+    chipArea.appendChild(el);
+  });
+}
+
 function renderTabs() {
-  const box = document.getElementById("tabs");
-  box.innerHTML = "";
-  CATEGORIES.forEach((cat, i) => {
-    const btn = document.createElement("button");
-    btn.textContent = cat.name;
-    if (i === currentTab) btn.classList.add("active");
+  tabsEl.innerHTML = '';
+  categories.forEach(cat => {
+    const btn = document.createElement('button');
+    btn.className = 'tab' + (cat === currentCat ? ' active' : '');
+    btn.textContent = cat;
     btn.onclick = () => {
-      currentTab = i;
+      currentCat = cat;
       renderTabs();
       renderButtons();
-      window.scrollTo(0, 0);
     };
-    box.appendChild(btn);
+    tabsEl.appendChild(btn);
   });
 }
 
-// ===== ボタン描画 =====
 function renderButtons() {
-  const box = document.getElementById("buttons");
-  box.innerHTML = "";
-  const tags = CATEGORIES[currentTab].tags;
-  tags.forEach(tag => {
-    const btn = document.createElement("button");
-    btn.textContent = tag.label;
-    if (tag.clothing) btn.classList.add("clothing");
-    btn.onclick = () => onTagClick(tag);
-    box.appendChild(btn);
+  buttonsEl.innerHTML = '';
+  const items = TAG_DATA[currentCat] || [];
+  items.forEach(item => {
+    const btn = document.createElement('button');
+    btn.className = 'btn' + (item.type === 'group' ? ' group' : '') + (isSelected(item) ? ' selected' : '');
+    btn.textContent = item.label;
+    btn.onclick = () => handleClick(item);
+    buttonsEl.appendChild(btn);
   });
 }
 
-// ===== タグクリック =====
-function onTagClick(tag) {
-  if (tag.clothing) {
-    openColorModal(tag);
-  } else {
-    addTag(tag.text, tag.label);
+function isSelected(item) {
+  if (item.type === 'normal' || item.type === 'clothing') {
+    return chips.some(c => c.eng === item.eng);
+  }
+  return false; // groups not selected as whole
+}
+
+function handleClick(item) {
+  if (item.type === 'normal') {
+    toggleChip({ eng: item.eng, label: item.label, weight: 1 });
+  } else if (item.type === 'clothing') {
+    openColorModal(item);
+  } else if (item.type === 'group') {
+    openGroupModal(item);
   }
 }
 
-function addTag(text, label, weight = 1.0) {
-  const idx = selected.findIndex(s => s.text === text);
+function toggleChip(chipData) {
+  const idx = chips.findIndex(c => c.eng === chipData.eng);
   if (idx >= 0) {
-    selected.splice(idx, 1);
+    chips.splice(idx, 1);
   } else {
-    selected.push({ text, label, weight });
+    chips.push(chipData);
   }
-  save();
-  renderChips();
+  saveChips();
+  renderButtons();
 }
 
-// ===== 色選択 =====
-function openColorModal(tag) {
-  currentClothing = tag;
-  document.getElementById("colorTitle").textContent = tag.label + " の色を選択";
-  const box = document.getElementById("colorButtons");
-  box.innerHTML = "";
-  COLORS.forEach(c => {
-    const btn = document.createElement("button");
-    btn.textContent = c.label;
-    btn.onclick = () => selectColor(c);
-    box.appendChild(btn);
-  });
-  document.getElementById("colorModal").classList.remove("hidden");
-}
-
-function selectColor(color) {
-  const base = currentClothing.base;
-  const text = color.value + "_" + base.replace(/ /g, "_");
-  const label = color.label + "の" + currentClothing.label;
-  addTag(text, label);
-  closeColorModal();
-}
-
-function closeColorModal() {
-  document.getElementById("colorModal").classList.add("hidden");
-  currentClothing = null;
-}
-
-// ===== チップ描画 =====
-function renderChips() {
-  const box = document.getElementById("chips");
-  box.innerHTML = "";
-  if (selected.length === 0) {
-    box.innerHTML = '<span class="hint">ここに選択したプロンプトが表示されます</span>';
-    return;
-  }
-  selected.forEach((s, i) => {
-    const chip = document.createElement("span");
-    chip.className = "chip";
-    chip.textContent = s.label;
-    if (s.weight !== 1.0) {
-      const w = document.createElement("span");
-      w.className = "weight";
-      w.textContent = s.weight;
-      chip.appendChild(w);
-    }
-    chip.onclick = () => openWeightModal(i);
-    chip.oncontextmenu = (e) => {
-      e.preventDefault();
-      selected.splice(i, 1);
-      save();
-      renderChips();
+function openColorModal(item) {
+  modalTitle.textContent = item.label + ' の色を選択';
+  modalOptions.innerHTML = '';
+  COLORS.forEach(([engc, jpc]) => {
+    const b = document.createElement('button');
+    b.textContent = jpc;
+    b.onclick = () => {
+      const fullEng = engc + '_' + item.base;
+      const fullLabel = jpc + item.label;
+      toggleChip({ eng: fullEng, label: fullLabel, weight: 1 });
+      modal.classList.add('hidden');
     };
-    box.appendChild(chip);
+    modalOptions.appendChild(b);
   });
+  modal.classList.remove('hidden');
 }
 
-// ===== 重み =====
-function openWeightModal(index) {
-  currentChipIndex = index;
-  document.getElementById("weightInput").value = selected[index].weight;
-  document.getElementById("weightModal").classList.remove("hidden");
-  document.getElementById("weightInput").focus();
+function openGroupModal(item) {
+  modalTitle.textContent = item.label;
+  modalOptions.innerHTML = '';
+  item.options.forEach(opt => {
+    const b = document.createElement('button');
+    b.textContent = opt.label;
+    b.onclick = () => {
+      toggleChip({ eng: opt.eng, label: opt.label, weight: 1 });
+      modal.classList.add('hidden');
+    };
+    modalOptions.appendChild(b);
+  });
+  modal.classList.remove('hidden');
 }
 
-function applyWeight() {
-  const val = parseFloat(document.getElementById("weightInput").value);
-  if (!isNaN(val) && val > 0) {
-    selected[currentChipIndex].weight = val;
-    save();
-    renderChips();
+document.getElementById('modalClose').onclick = () => modal.classList.add('hidden');
+document.getElementById('weightSave').onclick = () => {
+  if (currentWeightChip !== null) {
+    chips[currentWeightChip].weight = parseFloat(weightInput.value) || 1;
+    saveChips();
   }
-  closeWeightModal();
-}
+  weightModal.classList.add('hidden');
+};
+document.getElementById('weightCancel').onclick = () => weightModal.classList.add('hidden');
 
-function closeWeightModal() {
-  document.getElementById("weightModal").classList.add("hidden");
-  currentChipIndex = -1;
-}
-
-// ===== コピー =====
-function copyPrompt() {
-  const parts = selected.map(s => {
-    if (s.weight === 1.0) return s.text;
-    return s.weight + "::" + s.text + "::";
+document.getElementById('copyBtn').onclick = () => {
+  const parts = chips.map(c => {
+    if (c.weight && c.weight !== 1) {
+      return `${c.weight}::${c.eng}::`;
+    }
+    return c.eng;
   });
-  const text = parts.join(", ");
-  navigator.clipboard.writeText(text).then(() => {
-    alert("コピーしました:\n" + text);
-  }).catch(() => {
-    const ta = document.createElement("textarea");
-    ta.value = text;
-    document.body.appendChild(ta);
-    ta.select();
-    document.execCommand("copy");
-    document.body.removeChild(ta);
-    alert("コピーしました:\n" + text);
-  });
-}
+  const text = parts.join(', ');
+  navigator.clipboard.writeText(text).then(() => alert('コピーしました'));
+};
 
-function clearAll() {
-  if (confirm("すべて消去しますか？")) {
-    selected = [];
-    save();
-    renderChips();
+document.getElementById('clearBtn').onclick = () => {
+  if (confirm('全部消しますか？')) {
+    chips = [];
+    saveChips();
   }
-}
+};
 
-function save() {
-  try {
-    localStorage.setItem("nai_selected", JSON.stringify(selected));
-  } catch (e) {}
-}
-
-init();
+// Init
+renderTabs();
+renderButtons();
+renderChips();

@@ -1,49 +1,45 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>NovelAI プロンプトツール</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>NovelAI プロンプトツール</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <header>
-    <h1>NovelAI プロンプトツール</h1>
-    <div class="actions">
-      <button id="copyBtn">コピー</button>
-      <button id="clearBtn">全消去</button>
-    </div>
-  </header>
-
-  <div id="chips" class="chips">
-    <span class="hint">ここに選択したプロンプトが表示されます</span>
+<header>
+  <h1>NovelAI Prompt</h1>
+  <div class="header-btns">
+    <button id="copyBtn">コピー</button>
+    <button id="clearBtn">全消去</button>
   </div>
+</header>
+<div id="chipArea" class="chip-area"></div>
+<div id="tabs" class="tabs"></div>
+<div id="buttons" class="buttons"></div>
 
-  <div id="tabs" class="tabs"></div>
-  <div id="buttons" class="buttons"></div>
-
-  <!-- 色選択モーダル -->
-  <div id="colorModal" class="modal hidden">
-    <div class="modal-content">
-      <h3 id="colorTitle">色を選択</h3>
-      <div id="colorButtons" class="color-buttons"></div>
-      <button id="colorCancel" class="cancel">キャンセル</button>
-    </div>
+<!-- Modal -->
+<div id="modal" class="modal hidden">
+  <div class="modal-content">
+    <h2 id="modalTitle"></h2>
+    <div id="modalOptions" class="modal-options"></div>
+    <button id="modalClose">閉じる</button>
   </div>
+</div>
 
-  <!-- 重み入力モーダル -->
-  <div id="weightModal" class="modal hidden">
-    <div class="modal-content">
-      <h3>重みを入力</h3>
-      <input type="number" id="weightInput" step="0.1" min="0.1" max="5" value="1.0">
-      <div class="modal-actions">
-        <button id="weightOk">決定</button>
-        <button id="weightCancel" class="cancel">キャンセル</button>
-      </div>
+<!-- Weight Modal -->
+<div id="weightModal" class="modal hidden">
+  <div class="modal-content">
+    <h2>重み設定</h2>
+    <input type="number" id="weightInput" step="0.1" min="0.1" max="5" value="1">
+    <div>
+      <button id="weightSave">保存</button>
+      <button id="weightCancel">キャンセル</button>
     </div>
   </div>
+</div>
 
-  <script src="tags.js"></script>
-  <script src="app.js"></script>
+<script src="tags.js"></script>
+<script src="app.js"></script>
 </body>
 </html>
