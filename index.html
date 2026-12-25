@@ -18,12 +18,12 @@
 <div id="tabs" class="tabs"></div>
 <div id="buttons" class="buttons"></div>
 
-<!-- Modal -->
+<!-- Selection Modal -->
 <div id="modal" class="modal hidden">
   <div class="modal-content">
     <h2 id="modalTitle"></h2>
     <div id="modalOptions" class="modal-options"></div>
-    <button id="modalClose">閉じる</button>
+    <button id="modalClose" class="btn-secondary">閉じる</button>
   </div>
 </div>
 
@@ -32,9 +32,21 @@
   <div class="modal-content">
     <h2>重み設定</h2>
     <input type="number" id="weightInput" step="0.1" min="0.1" max="5" value="1">
-    <div>
-      <button id="weightSave">保存</button>
-      <button id="weightCancel">キャンセル</button>
+    <div class="modal-actions">
+      <button id="weightSave" class="btn-primary">保存</button>
+      <button id="weightCancel" class="btn-secondary">キャンセル</button>
+    </div>
+  </div>
+</div>
+
+<!-- Number Modal -->
+<div id="numberModal" class="modal hidden">
+  <div class="modal-content">
+    <h2 id="numberTitle">人数を入力</h2>
+    <input type="number" id="numberInput" min="1" max="20" value="1">
+    <div class="modal-actions">
+      <button id="numberConfirm" class="btn-primary">決定</button>
+      <button id="numberCancel" class="btn-secondary">キャンセル</button>
     </div>
   </div>
 </div>

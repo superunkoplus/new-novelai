@@ -333,122 +333,6 @@ window.TAG_DATA = {
       "base": "transparent_censor"
     }
   ],
-  "人数・性別": [
-    {
-      "type": "normal",
-      "eng": "1girl",
-      "label": "女の子1人",
-      "base": "1girl"
-    },
-    {
-      "type": "normal",
-      "eng": "2girls",
-      "label": "女の子2人",
-      "base": "2girls"
-    },
-    {
-      "type": "normal",
-      "eng": "3girls",
-      "label": "女の子3人",
-      "base": "3girls"
-    },
-    {
-      "type": "normal",
-      "eng": "4girls",
-      "label": "女の子4人",
-      "base": "4girls"
-    },
-    {
-      "type": "normal",
-      "eng": "5girls",
-      "label": "女の子5人",
-      "base": "5girls"
-    },
-    {
-      "type": "normal",
-      "eng": "6+girls",
-      "label": "女の子6人以上",
-      "base": "6+girls"
-    },
-    {
-      "type": "normal",
-      "eng": "1boy",
-      "label": "男の子1人",
-      "base": "1boy"
-    },
-    {
-      "type": "normal",
-      "eng": "2boys",
-      "label": "男の子2人",
-      "base": "2boys"
-    },
-    {
-      "type": "normal",
-      "eng": "3boys",
-      "label": "男の子3人",
-      "base": "3boys"
-    },
-    {
-      "type": "normal",
-      "eng": "4boys",
-      "label": "男の子4人",
-      "base": "4boys"
-    },
-    {
-      "type": "normal",
-      "eng": "5boys",
-      "label": "男の子5人",
-      "base": "5boys"
-    },
-    {
-      "type": "normal",
-      "eng": "6+boys",
-      "label": "男の子6人以上",
-      "base": "6+boys"
-    },
-    {
-      "type": "normal",
-      "eng": "multiple_girls",
-      "label": "複数の女の子",
-      "base": "multiple_girls"
-    },
-    {
-      "type": "normal",
-      "eng": "multiple_boys",
-      "label": "複数の男の子",
-      "base": "multiple_boys"
-    },
-    {
-      "type": "normal",
-      "eng": "solo",
-      "label": "1人だけ",
-      "base": "solo"
-    },
-    {
-      "type": "normal",
-      "eng": "duo",
-      "label": "2人組",
-      "base": "duo"
-    },
-    {
-      "type": "normal",
-      "eng": "trio",
-      "label": "3人組",
-      "base": "trio"
-    },
-    {
-      "type": "normal",
-      "eng": "group",
-      "label": "グループ",
-      "base": "group"
-    },
-    {
-      "type": "normal",
-      "eng": "crowd",
-      "label": "群衆",
-      "base": "crowd"
-    }
-  ],
   "色調": [
     {
       "type": "normal",
@@ -1252,42 +1136,6 @@ window.TAG_DATA = {
     },
     {
       "type": "normal",
-      "eng": "small_breasts",
-      "label": "小さい胸",
-      "base": "small_breasts"
-    },
-    {
-      "type": "normal",
-      "eng": "medium_breasts",
-      "label": "普通サイズの胸",
-      "base": "medium_breasts"
-    },
-    {
-      "type": "normal",
-      "eng": "large_breasts",
-      "label": "大きい胸",
-      "base": "large_breasts"
-    },
-    {
-      "type": "normal",
-      "eng": "huge_breasts",
-      "label": "巨乳",
-      "base": "huge_breasts"
-    },
-    {
-      "type": "normal",
-      "eng": "gigantic_breasts",
-      "label": "超巨乳",
-      "base": "gigantic_breasts"
-    },
-    {
-      "type": "normal",
-      "eng": "flat_chest",
-      "label": "平らな胸",
-      "base": "flat_chest"
-    },
-    {
-      "type": "normal",
       "eng": "cleavage",
       "label": "胸の谷間",
       "base": "cleavage"
@@ -1530,12 +1378,6 @@ window.TAG_DATA = {
     },
     {
       "type": "normal",
-      "eng": "glowing_eyes",
-      "label": "光る目",
-      "base": "glowing_eyes"
-    },
-    {
-      "type": "normal",
       "eng": "slit_pupils",
       "label": "縦長の瞳孔",
       "base": "slit_pupils"
@@ -1687,30 +1529,6 @@ window.TAG_DATA = {
       "eng": "hair",
       "label": "髪",
       "base": "hair"
-    },
-    {
-      "type": "normal",
-      "eng": "long_hair",
-      "label": "ロングヘア",
-      "base": "long_hair"
-    },
-    {
-      "type": "normal",
-      "eng": "short_hair",
-      "label": "ショートヘア",
-      "base": "short_hair"
-    },
-    {
-      "type": "normal",
-      "eng": "medium_hair",
-      "label": "ミディアムヘア",
-      "base": "medium_hair"
-    },
-    {
-      "type": "normal",
-      "eng": "very_long_hair",
-      "label": "超ロングヘア",
-      "base": "very_long_hair"
     },
     {
       "type": "normal",
@@ -2555,36 +2373,6 @@ window.TAG_DATA = {
           "label": "濃い褐色肌"
         }
       ]
-    },
-    {
-      "type": "normal",
-      "eng": "pale_skin",
-      "label": "青白い肌",
-      "base": "pale_skin"
-    },
-    {
-      "type": "normal",
-      "eng": "fair_skin",
-      "label": "色白",
-      "base": "fair_skin"
-    },
-    {
-      "type": "normal",
-      "eng": "tan",
-      "label": "日焼け肌",
-      "base": "tan"
-    },
-    {
-      "type": "normal",
-      "eng": "dark_skin",
-      "label": "褐色肌",
-      "base": "dark_skin"
-    },
-    {
-      "type": "normal",
-      "eng": "very_dark_skin",
-      "label": "濃い褐色肌",
-      "base": "very_dark_skin"
     },
     {
       "type": "normal",
@@ -5050,6 +4838,78 @@ window.TAG_DATA = {
   "頭の装具": [
     {
       "type": "normal",
+      "eng": "aqua_hat",
+      "label": "水色の帽子",
+      "base": "aqua_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "black_hat",
+      "label": "黒の帽子",
+      "base": "black_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "blue_hat",
+      "label": "青の帽子",
+      "base": "blue_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "brown_hat",
+      "label": "茶色の帽子",
+      "base": "brown_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "green_hat",
+      "label": "緑の帽子",
+      "base": "green_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "grey_hat",
+      "label": "灰色の帽子",
+      "base": "grey_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "orange_hat",
+      "label": "オレンジの帽子",
+      "base": "orange_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "pink_hat",
+      "label": "ピンクの帽子",
+      "base": "pink_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "purple_hat",
+      "label": "紫の帽子",
+      "base": "purple_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "red_hat",
+      "label": "赤の帽子",
+      "base": "red_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "white_hat",
+      "label": "白の帽子",
+      "base": "white_hat"
+    },
+    {
+      "type": "normal",
+      "eng": "yellow_hat",
+      "label": "黄色の帽子",
+      "base": "yellow_hat"
+    },
+    {
+      "type": "normal",
       "eng": "baseball_cap",
       "label": "野球帽",
       "base": "baseball_cap"
@@ -6683,6 +6543,78 @@ window.TAG_DATA = {
       "eng": "unworn_mask",
       "label": "外したマスク",
       "base": "unworn_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "aqua_mask",
+      "label": "水色のマスク",
+      "base": "aqua_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "black_mask",
+      "label": "黒のマスク",
+      "base": "black_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "blue_mask",
+      "label": "青のマスク",
+      "base": "blue_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "brown_mask",
+      "label": "茶色のマスク",
+      "base": "brown_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "green_mask",
+      "label": "緑のマスク",
+      "base": "green_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "grey_mask",
+      "label": "灰色のマスク",
+      "base": "grey_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "orange_mask",
+      "label": "オレンジのマスク",
+      "base": "orange_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "pink_mask",
+      "label": "ピンクのマスク",
+      "base": "pink_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "purple_mask",
+      "label": "紫のマスク",
+      "base": "purple_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "red_mask",
+      "label": "赤のマスク",
+      "base": "red_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "white_mask",
+      "label": "白のマスク",
+      "base": "white_mask"
+    },
+    {
+      "type": "normal",
+      "eng": "yellow_mask",
+      "label": "黄色のマスク",
+      "base": "yellow_mask"
     },
     {
       "type": "normal",
@@ -9950,7 +9882,7 @@ window.TAG_DATA = {
         },
         {
           "eng": "cunnilingus",
-          "label": "クンニ"
+          "label": "クンニリングス"
         },
         {
           "eng": "paizuri",
@@ -14725,6 +14657,22 @@ window.TAG_DATA = {
           "label": "メッシュ入りの髪"
         }
       ]
+    }
+  ],
+  "人数・性別": [
+    {
+      "type": "number",
+      "label": "女の子の人数",
+      "prefix": "girls",
+      "singular": "girl",
+      "jpBase": "女性"
+    },
+    {
+      "type": "number",
+      "label": "男の子の人数",
+      "prefix": "boys",
+      "singular": "boy",
+      "jpBase": "男性"
     }
   ]
 };
