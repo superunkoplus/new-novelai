@@ -1,2 +1,0 @@
-window.CAT_DATA = window.CAT_DATA || {};
-window.CAT_DATA[26] = [{"label": "pale 肌", "text": "pale_skin"}, {"label": "fair 肌", "text": "fair_skin"}, {"label": "tan", "text": "tan"}, {"label": "dark 肌", "text": "dark_skin"}, {"label": "very dark 肌", "text": "very_dark_skin"}, {"label": "tanlines", "text": "tanlines"}, {"label": "照れ", "text": "blush"}, {"label": "sweat", "text": "sweat"}, {"label": "wet", "text": "wet"}, {"label": "shiny 肌", "text": "shiny_skin"}, {"label": "oiled 肌", "text": "oiled_skin"}];
